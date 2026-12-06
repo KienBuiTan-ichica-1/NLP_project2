@@ -18,7 +18,7 @@ SAMPLES_CSV = ROOT / "data" / "samples.csv"
 
 CATEGORIES = ("text", "nontext")
 RANDOM_SEED = 42
-SAMPLE_SIZE = 1000
+SAMPLE_SIZE = 3000
 
 
 # --------------------------------------------------------------------------- #

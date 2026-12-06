@@ -165,6 +165,13 @@ print("PDF pages:", len(PdfReader(str(pdf)).pages))
 from google.colab import files
 files.download(str(pdf))
 """),
+    md("### 9.1 Tải checkpoint CSV về máy (tuỳ chọn)"),
+    code("""import shutil
+from google.colab import files
+
+shutil.make_archive("/content/oprb_per_image", "zip", "results/per_image")
+files.download("/content/oprb_per_image.zip")
+"""),
     md("## 10. Kiểm tra tiến độ lần cuối"),
     code("!python src/progress.py --target {TARGET}"),
     md("""## Ghi chú khi phiên Colab bị ngắt
