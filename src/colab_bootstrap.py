@@ -22,18 +22,21 @@ newer Drive checkpoint is never overwritten by an older git snapshot.
 from __future__ import annotations
 
 import argparse
+import csv
 import os
 import shutil
 import subprocess
 from pathlib import Path
 
 PERSIST = ("results", "report")
+csv.field_size_limit(10**9)  # transcripts can exceed the 128 KB default
 
 
 def _rows(path: Path) -> int:
+    """Number of CSV records (transcripts may contain embedded newlines)."""
     try:
-        with path.open(encoding="utf-8") as handle:
-            return max(0, sum(1 for _ in handle) - 1)
+        with path.open(encoding="utf-8", newline="") as handle:
+            return max(0, sum(1 for _ in csv.reader(handle)) - 1)
     except Exception:
         return -1
 
@@ -76,6 +79,8 @@ def main() -> None:
     parser.add_argument("--repo", type=Path, default=Path.cwd())
     parser.add_argument("--drive", type=Path, required=True)
     parser.add_argument("--data-mode", choices=("local", "drive"), default="local")
+    parser.add_argument("--no-seed", action="store_true",
+                        help="do not copy the git snapshot of results/report into Drive")
     args = parser.parse_args()
 
     repo, drive = args.repo.resolve(), args.drive
@@ -84,10 +89,13 @@ def main() -> None:
         (drive / sub).mkdir(parents=True, exist_ok=True)
 
     # Merge the git snapshot into Drive before replacing directories.
-    for sub in PERSIST:
-        local = repo / sub
-        if local.exists() and not local.is_symlink():
-            _merge_tree(local, drive / sub)
+    # --no-seed is used for a clean same-machine Colab run: checkpoints measured
+    # on another machine must not overwrite fresh Colab results.
+    if not args.no_seed:
+        for sub in PERSIST:
+            local = repo / sub
+            if local.exists() and not local.is_symlink():
+                _merge_tree(local, drive / sub)
 
     # Sample list: keep the longer version (repo 3,000 rows vs Drive after a 4k run).
     local_samples = repo / "data" / "samples.csv"
