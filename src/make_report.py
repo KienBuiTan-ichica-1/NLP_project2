@@ -405,10 +405,10 @@ tái tạo so với thứ tự token trong ground truth.</p>
     return html_doc
 
 
-def html_to_pdf(html_path: Path, pdf_path: Path) -> None:
+def _pdf_chromium(html_path: Path, pdf_path: Path) -> bool:
     browser = EDGE if EDGE.exists() else CHROME
     if not browser.exists():
-        raise SystemExit("Neither Edge nor Chrome found for HTML->PDF printing.")
+        return False
     with tempfile.TemporaryDirectory() as tmp:
         user_data = Path(tmp) / "profile"
         cmd = [
@@ -417,8 +417,58 @@ def html_to_pdf(html_path: Path, pdf_path: Path) -> None:
             f"--print-to-pdf={pdf_path}", html_path.resolve().as_uri(),
         ]
         proc = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
-        if proc.returncode != 0 or not pdf_path.exists():
-            raise SystemExit(f"PDF print failed: {proc.stdout}\n{proc.stderr}")
+    if proc.returncode != 0 or not pdf_path.exists():
+        print("[pdf] chromium failed:", (proc.stderr or proc.stdout)[-300:])
+        return False
+    return True
+
+
+def _pdf_playwright(html_path: Path, pdf_path: Path) -> bool:
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception as exc:  # noqa: BLE001
+        print("[pdf] playwright not installed:", repr(exc)[:160])
+        return False
+    try:
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch(args=["--no-sandbox"])
+            page = browser.new_page()
+            page.goto(html_path.resolve().as_uri(), wait_until="load")
+            page.pdf(path=str(pdf_path), prefer_css_page_size=True,
+                     print_background=True)
+            browser.close()
+    except Exception as exc:  # noqa: BLE001
+        print("[pdf] playwright failed:", repr(exc)[:300])
+        return False
+    return pdf_path.exists()
+
+
+def _pdf_weasyprint(html_path: Path, pdf_path: Path) -> bool:
+    try:
+        from weasyprint import HTML
+    except Exception as exc:  # noqa: BLE001
+        print("[pdf] weasyprint not installed:", repr(exc)[:160])
+        return False
+    try:
+        HTML(string=html_path.read_text(encoding="utf-8"),
+             base_url=str(html_path.parent)).write_pdf(str(pdf_path))
+    except Exception as exc:  # noqa: BLE001
+        print("[pdf] weasyprint failed:", repr(exc)[:300])
+        return False
+    return pdf_path.exists()
+
+
+def html_to_pdf(html_path: Path, pdf_path: Path) -> None:
+    """Print HTML to PDF with whichever backend is available.
+
+    Local Windows: Edge/Chrome. Google Colab: Playwright Chromium
+    (``playwright install chromium``) or WeasyPrint.
+    """
+    pdf_path.unlink(missing_ok=True)
+    for backend in (_pdf_chromium, _pdf_playwright, _pdf_weasyprint):
+        if backend(html_path, pdf_path):
+            return
+    raise SystemExit("No HTML->PDF backend available (Chromium/Playwright/WeasyPrint).")
 
 
 def main() -> None:

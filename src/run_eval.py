@@ -11,6 +11,7 @@ import json
 import platform
 import time
 import traceback
+import types
 from pathlib import Path
 
 import pandas as pd
@@ -32,8 +33,12 @@ def run(model_name: str, limit: int, sample_size: int, resume: bool) -> Path:
     done: set[str] = set()
     rows: list[dict] = []
     if resume and out_csv.exists():
-        previous = pd.read_csv(out_csv).to_dict(orient="records")
-        rows = [r for r in previous if r.get("status") == "ok"]
+        try:
+            previous = pd.read_csv(out_csv, on_bad_lines="skip").to_dict(orient="records")
+        except Exception as exc:  # noqa: BLE001  (truncated checkpoint, e.g. power loss)
+            print(f"[resume] could not parse {out_csv}: {exc!r}; starting fresh", flush=True)
+            previous = []
+        rows = [r for r in previous if r.get("status") == "ok" and r.get("sample_id")]
         done = {r["sample_id"] for r in rows}
         print(f"[resume] {len(done)} completed rows loaded from {out_csv}")
 
@@ -43,7 +48,16 @@ def run(model_name: str, limit: int, sample_size: int, resume: bool) -> Path:
     load_sec = time.perf_counter() - t0
     print(f"[model] {model.display_name} on {model.device}, load={load_sec:.2f}s", flush=True)
 
-    import torch
+    try:
+        import torch
+    except Exception as exc:  # noqa: BLE001  (e.g. blocked DLL: Windows Smart App Control)
+        print("[warn] torch unavailable:", repr(exc)[:200], flush=True)
+        noop = lambda *a, **k: None  # noqa: E731
+        torch = types.SimpleNamespace(
+            __version__="unavailable",
+            cuda=types.SimpleNamespace(is_available=lambda: False, synchronize=noop,
+                                       empty_cache=noop, get_device_name=lambda *_: "cpu"),
+        )
 
     # Warm-up outside the measured loop (CUDA kernels/lazy imports).
     todo = [s for s in samples if s["sample_id"] not in done]

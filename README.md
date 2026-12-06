@@ -1,6 +1,6 @@
 # Lab 02 — Evaluating lightweight VLM/OCR models on occluded documents (OPRB)
 
-Zero-shot evaluation of five lightweight recognizers on **2,000 randomly sampled pages**
+Zero-shot evaluation of five lightweight recognizers on **3,000 randomly sampled pages**
 from the OPRB test split (6,000 text-region + 3,000 non-text-region occlusions).
 No model is trained or fine-tuned on OPRB.
 
@@ -19,9 +19,9 @@ No model is trained or fine-tuned on OPRB.
 * `kpurkayastha/OPRB` — test split only.
 * Inputs: `test/{text,nontext}/img/*.jpg` (occluded pages).
 * References: `test/{text,nontext}/gt/*.txt` (clean-page token annotations, evaluation only).
-* Sample: 2,000 pages drawn uniformly at random from the 9,000 test pages
-  (`seed = 42`), giving 1,339 text / 661 non-text pages (1,000-page base sample
-  plus a 1,000-page extension for bonus credit).
+* Sample: 3,000 pages drawn uniformly at random from the 9,000 test pages
+  (`seed = 42`), giving 1,996 text / 1,004 non-text pages (a 2,000-page base
+  sample plus a 1,000-page extension for bonus credit).
 * Clean images (`img_gt/`) and occluded annotations (`annots/`) are never downloaded
   or passed to the models.
 
@@ -44,7 +44,7 @@ The released OPRB annotation files contain **10 tab-separated fields**
 ```
 data/
   oprb/test/{text,nontext}/{img,gt}/     downloaded test data
-  samples.csv                             evaluated page list (2,000 rows)
+  samples.csv                             evaluated page list (3,000 rows)
 src/
   download_data.py                        download + flat extraction
   common.py                               dataset index, sampling, GT parsing, metrics
@@ -68,11 +68,11 @@ report/
 ```powershell
 python -m pip install -r requirements.txt
 python src/download_data.py
-python src/run_eval.py --model tesseract --sample-size 2000 --limit 2000
-python src/run_eval.py --model rapidocr  --sample-size 2000 --limit 2000
-python src/run_eval.py --model easyocr   --sample-size 2000 --limit 2000
-python src/run_eval.py --model doctr     --sample-size 2000 --limit 2000
-python src/run_eval.py --model florence2 --sample-size 2000 --limit 2000
+python src/run_eval.py --model tesseract --sample-size 3000 --limit 3000
+python src/run_eval.py --model rapidocr  --sample-size 3000 --limit 3000
+python src/run_eval.py --model easyocr   --sample-size 3000 --limit 3000
+python src/run_eval.py --model doctr     --sample-size 3000 --limit 3000
+python src/run_eval.py --model florence2 --sample-size 3000 --limit 3000
 python src/aggregate.py
 python src/make_report.py --student-id 24120401
 ```
@@ -80,7 +80,27 @@ python src/make_report.py --student-id 24120401
 Every runner checkpoints after each page and resumes automatically, so an interrupted
 run can simply be restarted.
 
+## Google Colab
+
+`notebooks/OPRB_Colab.ipynb` runs the same pipeline on Colab: clone → mount Drive →
+install → download OPRB → run the five models with a live progress table → aggregate →
+export PDF. `data/`, `results/` and `report/` are symlinked into
+`MyDrive/OPRB_Lab02`, and `src/colab_bootstrap.py` keeps whichever checkpoint CSV has
+more completed rows, so local and Colab runs can be merged safely.
+
+Progress at any time:
+
+```powershell
+python src/progress.py            # table: done / target, s/page, ETA
+python src/progress.py --json     # machine-readable
+```
+
 ## Hardware
 
 AMD Ryzen 5 5600H, 12 threads; NVIDIA GTX 1650 4 GB; Windows 11; Python 3.11;
 PyTorch 2.5.1+cu118; Transformers 4.46.3.
+
+> **Windows Smart App Control** can block PyTorch's unsigned DLLs
+> (`OSError: [WinError 4551] ... asmjit.dll`). The CPU models keep working because
+> `run_eval.py` treats torch as optional; the GPU models then need Colab (or Smart App
+> Control turned off). This is an OS policy, not a project dependency issue.
