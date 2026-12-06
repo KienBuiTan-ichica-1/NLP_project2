@@ -55,6 +55,8 @@ drive.mount("/content/drive")
 os.environ["GIT_TERMINAL_PROMPT"] = "0"
 RESET_REPO = True  # xoá checkout cũ; kết quả trên Drive vẫn an toàn
 
+os.chdir(os.path.dirname(os.path.abspath(REPO_DIR)))  # leave checkout before deleting/re-cloning it
+
 if RESET_REPO and os.path.exists(REPO_DIR):
     if os.path.isdir(REPO_DIR):
         shutil.rmtree(REPO_DIR)  # báo lỗi rõ ràng nếu thư mục bị khoá
