@@ -69,37 +69,61 @@ subprocess.run([sys.executable, "src/colab_bootstrap.py",
 """),
     md("""## 5. Cài môi trường
 
-Mất khoảng 5–10 phút. Pin đúng phiên bản đã dùng khi chạy local để kết quả tái lập được."""),
-    code("""!apt-get -qq update
+Mất khoảng 5–10 phút. **Không pin torch/torchvision**: dùng bản CUDA có sẵn của Colab.
+Pin cứng (`torch==2.5.1`, `torchvision==0.20.1`) dễ lỗi
+`No matching distribution` khi ảnh Colab đổi phiên bản Python. Mọi lệnh pip dùng
+`sys.executable` để chắc chắn cài đúng interpreter của kernel."""),
+    code("""import importlib.util, subprocess, sys
+
+print("python:", sys.version.split()[0])
+subprocess.run([sys.executable, "-m", "pip", "-q", "install", "-U", "pip"], check=False)
+
+# 1) Tesseract + font tiếng Việt cho PDF
+!apt-get -qq update
 !apt-get -qq install -y tesseract-ocr tesseract-ocr-eng fonts-noto-core > /dev/null
-!pip -q install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
-!pip -q install numpy==2.0.2 transformers==4.46.3 huggingface-hub==0.36.2 accelerate timm einops tiktoken pytesseract rapidocr-onnxruntime==1.4.4 onnxruntime==1.19.2 easyocr==1.7.2 python-doctr==1.2.0 pypdf playwright
-!python -m playwright install chromium
+
+# 2) torch: dùng bản có sẵn; chỉ cài nếu runtime thật sự thiếu
+if importlib.util.find_spec("torch") is None:
+    print("torch not found -> installing from PyPI")
+    subprocess.run([sys.executable, "-m", "pip", "-q", "install", "torch", "torchvision"], check=True)
+else:
+    print("torch already installed")
+
+# 3) Các thư viện còn lại (không kéo theo torch/torchvision)
+pkgs = ["transformers==4.46.3", "huggingface-hub==0.36.2", "accelerate", "timm",
+        "einops", "tiktoken", "pytesseract", "pypdf", "playwright",
+        "easyocr==1.7.2", "python-doctr[torch]==1.2.0"]
+subprocess.run([sys.executable, "-m", "pip", "-q", "install", *pkgs], check=True)
+subprocess.run([sys.executable, "-m", "playwright", "install", "chromium"], check=True)
 """),
-    code("""import torch, transformers, numpy, onnxruntime
-print("torch      ", torch.__version__, "| cuda:", torch.cuda.is_available())
+    code("""import torch, torchvision, transformers
+
+print("torch       ", torch.__version__, "| cuda:", torch.cuda.is_available())
 if torch.cuda.is_available():
-    print("gpu        ", torch.cuda.get_device_name(0))
+    print("gpu         ", torch.cuda.get_device_name(0))
+print("torchvision ", torchvision.__version__)
 print("transformers", transformers.__version__)
-print("numpy      ", numpy.__version__)
-print("onnxruntime", onnxruntime.__version__)
 """),
     md("## 5.1 Preflight — kiểm tra engine trước khi chạy dài"),
     code("""# Import từng engine một lần để lỗi cài đặt lộ ra ngay, không phải sau 1 giờ chạy.
 import importlib
-for mod in ["pytesseract", "rapidocr_onnxruntime", "easyocr", "doctr",
-            "transformers", "timm", "einops", "tiktoken"]:
+for mod in ["pytesseract", "easyocr", "doctr", "transformers", "timm", "einops", "tiktoken"]:
     try:
         m = importlib.import_module(mod)
         print(f"{mod:<24} ok   {getattr(m, '__version__', '')}")
     except Exception as exc:
         print(f"{mod:<24} FAIL {exc!r}")
+
+import torch
+if not torch.cuda.is_available():
+    print("\\n[!] Không thấy GPU: Runtime -> Change runtime type -> T4 GPU rồi chạy lại cell 5.")
 """),
     code("""!tesseract --version | head -1"""),
     md("""## 6. Tải dữ liệu OPRB (1.9 GB, chỉ test split)
 
-Nếu Drive đã có `data/oprb` thì bước này tự bỏ qua."""),
-    code("""!python src/download_data.py
+Nếu đã có `data/oprb` thì bước này tự bỏ qua."""),
+    code("""import subprocess, sys
+subprocess.run([sys.executable, "src/download_data.py"], check=True)
 
 from pathlib import Path
 for cat in ("text", "nontext"):
@@ -107,13 +131,13 @@ for cat in ("text", "nontext"):
           "| gt:", len(list(Path(f"data/oprb/test/{cat}/gt").glob("*.txt"))))
 """),
     md("## 7. Mở rộng mẫu tới `TARGET` và xem tiến độ"),
-    code("""import sys
+    code("""import subprocess, sys
 sys.path.insert(0, "src")
 from common import ensure_samples
 
 rows = ensure_samples(TARGET)
 print("sample size:", len(rows))
-!python src/progress.py --target {TARGET}
+subprocess.run([sys.executable, "src/progress.py", "--target", str(TARGET)], check=False)
 """),
     md("""## 8. Hàm chạy + bảng tiến độ
 
@@ -220,9 +244,12 @@ if RUN_CPU_ON_COLAB:
 
 Nếu Tesseract/RapidOCR chạy xong trên máy local **sau** khi phiên Colab bắt đầu, cell
 dưới kéo CSV mới hơn từ GitHub (file nào nhiều dòng hơn thì thắng) trước khi tổng hợp."""),
-    code("!python src/sync_from_github.py"),
-    code("""!python src/aggregate.py
-!python src/make_report.py --student-id 24120401
+    code("""import subprocess, sys
+subprocess.run([sys.executable, "src/sync_from_github.py"], check=False)
+"""),
+    code("""import subprocess, sys
+subprocess.run([sys.executable, "src/aggregate.py"], check=True)
+subprocess.run([sys.executable, "src/make_report.py", "--student-id", "24120401"], check=True)
 """),
     code("""from pathlib import Path
 from pypdf import PdfReader
@@ -240,7 +267,9 @@ shutil.make_archive("/content/oprb_per_image", "zip", "results/per_image")
 files.download("/content/oprb_per_image.zip")
 """),
     md("## 10. Kiểm tra tiến độ lần cuối"),
-    code("!python src/progress.py --target {TARGET}"),
+    code("""import subprocess, sys
+subprocess.run([sys.executable, "src/progress.py", "--target", str(TARGET)], check=False)
+"""),
     md("""## Ghi chú khi phiên Colab bị ngắt
 
 1. Mở lại notebook, chạy từ **cell 2** (mount Drive) đến **cell 7**.
