@@ -214,7 +214,13 @@ if RUN_CPU_ON_COLAB:
     md("### 8.5 Tesseract — CPU (mặc định tắt vì đã chạy trên máy local)"),
     code("""if RUN_CPU_ON_COLAB:
     run_model("tesseract")"""),
-    md("## 9. Tổng hợp kết quả và xuất PDF"),
+    md("""## 9. Tổng hợp kết quả và xuất PDF
+
+### 9.0 Đồng bộ checkpoint mới nhất từ GitHub (tuỳ chọn)
+
+Nếu Tesseract/RapidOCR chạy xong trên máy local **sau** khi phiên Colab bắt đầu, cell
+dưới kéo CSV mới hơn từ GitHub (file nào nhiều dòng hơn thì thắng) trước khi tổng hợp."""),
+    code("!python src/sync_from_github.py"),
     code("""!python src/aggregate.py
 !python src/make_report.py --student-id 24120401
 """),
