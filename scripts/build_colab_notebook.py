@@ -81,6 +81,18 @@ print("transformers", transformers.__version__)
 print("numpy      ", numpy.__version__)
 print("onnxruntime", onnxruntime.__version__)
 """),
+    md("## 5.1 Preflight — kiểm tra engine trước khi chạy dài"),
+    code("""# Import từng engine một lần để lỗi cài đặt lộ ra ngay, không phải sau 1 giờ chạy.
+import importlib
+for mod in ["pytesseract", "rapidocr_onnxruntime", "easyocr", "doctr",
+            "transformers", "timm", "einops", "tiktoken"]:
+    try:
+        m = importlib.import_module(mod)
+        print(f"{mod:<24} ok   {getattr(m, '__version__', '')}")
+    except Exception as exc:
+        print(f"{mod:<24} FAIL {exc!r}")
+"""),
+    code("""!tesseract --version | head -1"""),
     md("""## 6. Tải dữ liệu OPRB (1.9 GB, chỉ test split)
 
 Nếu Drive đã có `data/oprb` thì bước này tự bỏ qua."""),
