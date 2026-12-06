@@ -145,7 +145,7 @@ if importlib.util.find_spec("torch") is None:
 # 3) Thư viện OCR/VLM (không để pip đụng vào torch/torchvision)
 pip("transformers==4.46.3", "huggingface-hub==0.36.2", "accelerate", "timm",
     "einops", "tiktoken", "pytesseract", "pypdf", "playwright",
-    "easyocr==1.7.2", "python-doctr[torch]==1.2.0")
+    "easyocr==1.7.2", "python-doctr[torch]==0.11.0")
 
 # 4) RapidOCR: wheel 1.4.4 khai báo python<3.13 nhưng là pure Python và không
 #    import module nào bị xoá ở 3.13 -> cài với --ignore-requires-python.

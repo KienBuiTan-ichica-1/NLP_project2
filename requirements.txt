@@ -13,7 +13,7 @@ pytesseract>=0.3.13
 rapidocr-onnxruntime==1.4.4
 onnxruntime==1.19.2
 easyocr==1.7.2
-python-doctr[torch]==1.2.0
+python-doctr[torch]==0.11.0
 
 # Data / analysis
 numpy==2.0.2
