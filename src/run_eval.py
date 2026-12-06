@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import platform
 import time
 import traceback
@@ -23,6 +24,13 @@ from models import MODEL_REGISTRY, create_model
 
 METRIC_KEYS = ["cer", "wer", "token_precision", "token_recall", "token_f1",
                "gt_chars", "gt_words", "pred_chars", "pred_words"]
+
+
+def _save(rows: list[dict], path: Path) -> None:
+    """Atomic checkpoint write: a crash or a second writer cannot truncate the CSV."""
+    tmp = path.with_name(path.name + ".tmp")
+    pd.DataFrame(rows).to_csv(tmp, index=False)
+    os.replace(tmp, path)
 
 
 def run(model_name: str, limit: int, sample_size: int, resume: bool) -> Path:
@@ -112,13 +120,13 @@ def run(model_name: str, limit: int, sample_size: int, resume: bool) -> Path:
         # Checkpointing the whole CSV after every page becomes O(n^2) once the
         # transcripts are large; flush in small batches instead.
         if pending >= 10:
-            pd.DataFrame(rows).to_csv(out_csv, index=False)
+            _save(rows, out_csv)
             pending = 0
         if failures >= 10:
             print("[stop] too many failures", flush=True)
             break
 
-    pd.DataFrame(rows).to_csv(out_csv, index=False)
+    _save(rows, out_csv)
 
     model.close()
     info = {
