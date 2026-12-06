@@ -56,8 +56,10 @@ def index_dataset() -> list[dict]:
                 {
                     "category": category,
                     "sample_id": stem,
-                    "image_path": str(images[stem].relative_to(ROOT)),
-                    "gt_path": str(gts[stem].relative_to(ROOT)),
+                    # Persist portable paths so a samples.csv created on
+                    # Windows also works when the repository is run on Linux.
+                    "image_path": images[stem].relative_to(ROOT).as_posix(),
+                    "gt_path": gts[stem].relative_to(ROOT).as_posix(),
                     **parse_metadata(stem),
                 }
             )
@@ -77,7 +79,16 @@ def make_samples(size: int = SAMPLE_SIZE, seed: int = RANDOM_SEED) -> list[dict]
 def load_samples(path: Path = SAMPLES_CSV) -> list[dict]:
     import pandas as pd
 
-    return pd.read_csv(path).to_dict(orient="records")
+    rows = pd.read_csv(path).to_dict(orient="records")
+    # Existing committed samples.csv files may have been written on Windows,
+    # where pathlib serializes relative paths with backslashes. Linux treats
+    # those backslashes as ordinary filename characters.
+    for row in rows:
+        for key in ("image_path", "gt_path"):
+            value = row.get(key)
+            if isinstance(value, str):
+                row[key] = value.replace("\\", "/")
+    return rows
 
 
 def ensure_samples(size: int = SAMPLE_SIZE, seed: int = RANDOM_SEED) -> list[dict]:
@@ -111,7 +122,10 @@ def ensure_samples(size: int = SAMPLE_SIZE, seed: int = RANDOM_SEED) -> list[dic
 # --------------------------------------------------------------------------- #
 def read_gt_tokens(gt_path: str | Path) -> list[str]:
     tokens: list[str] = []
-    with open(ROOT / gt_path if not Path(gt_path).is_absolute() else gt_path, "r",
+    path = Path(str(gt_path).replace("\\", "/"))
+    if not path.is_absolute():
+        path = ROOT / path
+    with open(path, "r",
               encoding="utf-8-sig", errors="replace") as file:
         for line in file:
             # OPRB rows are: token, 7 numeric geometry fields, font, category.

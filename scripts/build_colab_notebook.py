@@ -278,6 +278,12 @@ def run_all(models=("easyocr", "doctr", "florence2"), retries=1):
                 break
             time.sleep(5)
     show_progress()
+    incomplete = [model for model in models if not is_complete(model)]
+    if incomplete:
+        raise RuntimeError(
+            "Các model chưa hoàn tất: " + ", ".join(incomplete)
+            + ". Kiểm tra logs/ và sửa lỗi trước khi tổng hợp báo cáo."
+        )
     print("\\nHoàn tất phần chạy mô hình. Chuyển sang mục 9 để tổng hợp và xuất PDF.")
 
 show_progress()
