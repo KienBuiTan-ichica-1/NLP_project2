@@ -114,11 +114,29 @@ print("sample size:", len(rows))
 """),
     md("""## 8. Hàm chạy + bảng tiến độ
 
-Mỗi cell dưới đây chạy **một mô hình** và tự cập nhật bảng tiến độ mỗi 20 giây
-(số trang đã xong, % hoàn thành, giây/trang, ETA). Log đầy đủ nằm trong `logs/`."""),
-    code("""import subprocess, sys, time
+Cell **8.0** chạy toàn bộ mô hình còn thiếu và tự cập nhật bảng tiến độ mỗi 20 giây
+(số trang đã xong, % hoàn thành, giây/trang, ETA). Các cell 8.1–8.5 dùng để chạy
+riêng từng mô hình khi cần. Log đầy đủ nằm trong `logs/`."""),
+    code("""import json, subprocess, sys, time
 from pathlib import Path
 from IPython.display import clear_output
+
+def _row(model, target=None):
+    target = target or TARGET
+    out = subprocess.run([sys.executable, "src/progress.py", "--target", str(target), "--json"],
+                         capture_output=True, text=True)
+    try:
+        data = json.loads(out.stdout)
+    except Exception:
+        return None
+    for row in data["models"]:
+        if row["model"] == model:
+            return row
+    return None
+
+def is_complete(model, target=None):
+    row = _row(model, target)
+    return bool(row and row["done"] >= row["target"])
 
 def show_progress(target=None, model=None, clear=True):
     target = target or TARGET
@@ -130,8 +148,11 @@ def show_progress(target=None, model=None, clear=True):
         clear_output(wait=True)
     print(out.stdout or out.stderr)
 
-def run_model(model, target=None):
+def run_model(model, target=None, skip_if_done=True):
     target = target or TARGET
+    if skip_if_done and is_complete(model, target):
+        print(f"[skip] {model}: đã đủ {target:,} trang")
+        return 0
     Path("logs").mkdir(exist_ok=True)
     log = Path("logs") / f"{model}.log"
     print(f"[{model}] starting, target={target:,}. Log: {log}")
@@ -148,12 +169,34 @@ def run_model(model, target=None):
     tail = log.read_text(encoding="utf-8", errors="replace").splitlines()[-12:]
     print(f"[{model}] exit={proc.returncode}")
     print("\\n".join(tail))
+    return proc.returncode
+
+def run_all(models=("easyocr", "doctr", "florence2"), retries=1):
+    for model in models:
+        if is_complete(model):
+            print(f"[skip] {model}: đã đủ {TARGET:,} trang")
+            continue
+        for attempt in range(1, retries + 2):
+            print(f"=== {model}: lần chạy {attempt} ===")
+            run_model(model, skip_if_done=False)
+            if is_complete(model):
+                break
+            time.sleep(5)
+    show_progress()
+    print("\\nHoàn tất phần chạy mô hình. Chuyển sang mục 9 để tổng hợp và xuất PDF.")
 
 show_progress()
 """),
-    md("""### 8.1 EasyOCR — ~40 phút / 3.000 ảnh (T4)
+    md("""### 8.0 RUN ALL — chạy mọi mô hình còn thiếu
 
-Chạy các mô hình nhanh trước để có kết quả sớm."""),
+Tesseract và RapidOCR đã/đang hoàn tất trên máy local (checkpoint đồng bộ qua Drive),
+nên mặc định cell dưới chỉ chạy 3 mô hình GPU. Muốn chạy lại cả 5 trên Colab:
+
+```python
+run_all(["tesseract", "rapidocr", "easyocr", "doctr", "florence2"])
+```"""),
+    code("""run_all(["easyocr", "doctr", "florence2"])"""),
+    md("### 8.1 EasyOCR — ~40 phút / 3.000 ảnh (T4)"),
     code("run_model(\"easyocr\")"),
     md("### 8.2 docTR — ~25 phút / 3.000 ảnh"),
     code("run_model(\"doctr\")"),
@@ -161,10 +204,13 @@ Chạy các mô hình nhanh trước để có kết quả sớm."""),
 
 Mô hình chậm nhất; nên chạy khi còn đủ thời gian phiên Colab."""),
     code("run_model(\"florence2\")"),
-    md("### 8.4 RapidOCR — CPU, ~2,5–3 giờ / 3.000 ảnh trên Colab"),
-    code("run_model(\"rapidocr\")"),
-    md("### 8.5 Tesseract — CPU, ~1,5 giờ / 3.000 ảnh"),
-    code("run_model(\"tesseract\")"),
+    md("### 8.4 RapidOCR — CPU (mặc định tắt vì đã chạy trên máy local)"),
+    code("""RUN_CPU_ON_COLAB = False  # đặt True nếu muốn chạy lại RapidOCR trên Colab
+if RUN_CPU_ON_COLAB:
+    run_model("rapidocr")"""),
+    md("### 8.5 Tesseract — CPU (mặc định tắt vì đã chạy trên máy local)"),
+    code("""if RUN_CPU_ON_COLAB:
+    run_model("tesseract")"""),
     md("## 9. Tổng hợp kết quả và xuất PDF"),
     code("""!python src/aggregate.py
 !python src/make_report.py --student-id 24120401
