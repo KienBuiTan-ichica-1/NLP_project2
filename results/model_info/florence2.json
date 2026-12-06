@@ -1,0 +1,14 @@
+{
+  "model": "florence2",
+  "display_name": "Florence-2-base-ft (VLM)",
+  "family": "VLM",
+  "device": "cuda",
+  "load_sec": 25.845864599992638,
+  "samples": 5,
+  "completed": 5,
+  "failures": 0,
+  "python": "3.11.9",
+  "torch": "2.5.1+cu118",
+  "cuda": "NVIDIA GeForce GTX 1650",
+  "timestamp": "2026-12-06 19:53:53"
+}

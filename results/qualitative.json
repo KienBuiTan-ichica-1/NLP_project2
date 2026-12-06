@@ -1,0 +1,50 @@
+[
+  {
+    "model": "tesseract",
+    "display": "Tesseract 5",
+    "type": "success",
+    "sample_id": "Sim__110.tar_1606.03508.gz_prelim_43_ori",
+    "category": "nontext",
+    "occlusion_type": "Sim",
+    "cer": 0.0322886989553656,
+    "wer": 0.047923322683706,
+    "gt": "figure 8: potential implementation of cnn-lstm model in a robotic material traditionally, training algorithms...",
+    "pred": "compute node figure 8: potential implementation of cnn-lstm model in a robotic material ‘traditionally,..."
+  },
+  {
+    "model": "tesseract",
+    "display": "Tesseract 5",
+    "type": "failure",
+    "sample_id": "Black_Ink__1p0pct__10.tar_1601.04756.gz_improved-sampling-techniques_4_ori",
+    "category": "nontext",
+    "occlusion_type": "Black_Ink",
+    "cer": 1.233226837060703,
+    "wer": 2.355555555555556,
+    "gt": "figure 4: distribution of the students’ data on 13 classes after applying ru. figure...",
+    "pred": "no. of instances ‘os shc tup tas spw sp} class name pe . g..."
+  },
+  {
+    "model": "easyocr",
+    "display": "EasyOCR",
+    "type": "success",
+    "sample_id": "Sim__110.tar_1606.03508.gz_prelim_43_ori",
+    "category": "nontext",
+    "occlusion_type": "Sim",
+    "cer": 0.2279202279202279,
+    "wer": 0.549520766773163,
+    "gt": "figure 8: potential implementation of cnn-lstm model in a robotic material traditionally, training algorithms...",
+    "pred": "output output output lstm lstm lstm layer layer layer cnn cnn cnn layers laycrs..."
+  },
+  {
+    "model": "easyocr",
+    "display": "EasyOCR",
+    "type": "failure",
+    "sample_id": "Black_Ink__2p0pct__100.tar_1506.08372.gz_aquila_mzhang_62_ori",
+    "category": "nontext",
+    "occlusion_type": "Black_Ink",
+    "cer": 1.12,
+    "wer": 1.4666666666666666,
+    "gt": "fig. a29.— same as fig. a1, but for the region of mho 3279. 63...",
+    "pred": "55\"' 45 4405279 1 8 -01o 56' 45\" i8hsom ji\" ra (jz000) fig; 129,..."
+  }
+]

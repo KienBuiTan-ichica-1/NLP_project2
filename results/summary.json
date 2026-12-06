@@ -1,0 +1,278 @@
+{
+  "dataset": {
+    "full_test": {
+      "pages": 9000,
+      "by_category": {
+        "text": 6000,
+        "nontext": 3000
+      },
+      "by_occlusion_type": {
+        "Black_Ink": 1537,
+        "Through_Dust": 1537,
+        "White_Burnt": 1537,
+        "White_Whitener": 1537,
+        "Through_Stamp": 1429,
+        "Sim": 1423
+      },
+      "by_density": {
+        "n/a": 2852,
+        "1p0pct": 2117,
+        "2p0pct": 2070,
+        "0p5pct": 1961
+      }
+    },
+    "sample": {
+      "pages": 1000,
+      "by_category": {
+        "text": 675,
+        "nontext": 325
+      },
+      "by_occlusion_type": {
+        "White_Burnt": 185,
+        "Sim": 172,
+        "Through_Stamp": 168,
+        "Through_Dust": 166,
+        "White_Whitener": 160,
+        "Black_Ink": 149
+      },
+      "by_density": {
+        "1p0pct": 251,
+        "2p0pct": 208,
+        "0p5pct": 201
+      }
+    },
+    "gt_sample": {
+      "mean_tokens": 632.859,
+      "median_tokens": 528.5,
+      "mean_chars": 4068.919,
+      "total_chars": 4068919,
+      "total_words": 634922
+    }
+  },
+  "overall": [
+    {
+      "model": "tesseract",
+      "display": "Tesseract 5",
+      "family": "OCR",
+      "n": 212,
+      "cer_corpus": 0.8074891853707071,
+      "wer_corpus": 0.829596241470274,
+      "cer_macro": 0.6040656716016689,
+      "wer_macro": 0.7215895838399884,
+      "precision": 0.6604869283624412,
+      "recall": 0.41749069959906737,
+      "f1": 0.48477714119679394,
+      "latency_mean": 0.9723683254723822,
+      "latency_median": 0.7949863499961793,
+      "latency_p95": 1.8884397100046042
+    },
+    {
+      "model": "easyocr",
+      "display": "EasyOCR",
+      "family": "OCR",
+      "n": 123,
+      "cer_corpus": 0.8732714824369915,
+      "wer_corpus": 0.9342963574763599,
+      "cer_macro": 0.7015590279627164,
+      "wer_macro": 0.8894073141857375,
+      "precision": 0.424597522277633,
+      "recall": 0.27544987190901077,
+      "f1": 0.3203156939060048,
+      "latency_mean": 1.758257634959532,
+      "latency_median": 1.3917842999944696,
+      "latency_p95": 3.788052899998728
+    }
+  ],
+  "by_category": [
+    {
+      "model": "tesseract",
+      "category": "nontext",
+      "n": 212,
+      "cer": 0.6040656716016689,
+      "wer": 0.7215895838399885,
+      "precision": 0.6604869283624413,
+      "recall": 0.4174906995990674,
+      "f1": 0.48477714119679394,
+      "latency": 0.9723683254723822,
+      "display": "Tesseract 5"
+    },
+    {
+      "model": "easyocr",
+      "category": "nontext",
+      "n": 123,
+      "cer": 0.7015590279627164,
+      "wer": 0.8894073141857375,
+      "precision": 0.424597522277633,
+      "recall": 0.27544987190901077,
+      "f1": 0.3203156939060048,
+      "latency": 1.758257634959532,
+      "display": "EasyOCR"
+    }
+  ],
+  "by_type": [
+    {
+      "model": "tesseract",
+      "occlusion_type": "Black_Ink",
+      "n": 46,
+      "cer": 0.6187452673962384,
+      "wer": 0.7401457828109943,
+      "precision": 0.6567455245289573,
+      "recall": 0.4233574888995542,
+      "f1": 0.4814775231175459,
+      "latency": 0.6678391369581653,
+      "display": "Tesseract 5"
+    },
+    {
+      "model": "tesseract",
+      "occlusion_type": "Sim",
+      "n": 52,
+      "cer": 0.5709972238457557,
+      "wer": 0.6835618717739642,
+      "precision": 0.6723710307720296,
+      "recall": 0.4357182110816806,
+      "f1": 0.5016359846961755,
+      "latency": 1.2045666980775422,
+      "display": "Tesseract 5"
+    },
+    {
+      "model": "tesseract",
+      "occlusion_type": "Through_Dust",
+      "n": 66,
+      "cer": 0.5832391928957582,
+      "wer": 0.7060973680968067,
+      "precision": 0.6632432749784622,
+      "recall": 0.449516383234115,
+      "f1": 0.5151829693339753,
+      "latency": 0.9499672954552807,
+      "display": "Tesseract 5"
+    },
+    {
+      "model": "tesseract",
+      "occlusion_type": "Through_Stamp",
+      "n": 48,
+      "cer": 0.6544582855880731,
+      "wer": 0.7663050445445093,
+      "precision": 0.6474080194954468,
+      "recall": 0.348086574081746,
+      "f1": 0.4278675143764521,
+      "latency": 1.0434619770830977,
+      "display": "Tesseract 5"
+    },
+    {
+      "model": "easyocr",
+      "occlusion_type": "Black_Ink",
+      "n": 46,
+      "cer": 0.7057906951236583,
+      "wer": 0.9042642542503581,
+      "precision": 0.4465435173031873,
+      "recall": 0.28598084807136165,
+      "f1": 0.33109547316327337,
+      "latency": 1.5517642543491093,
+      "display": "EasyOCR"
+    },
+    {
+      "model": "easyocr",
+      "occlusion_type": "Sim",
+      "n": 52,
+      "cer": 0.6992410587918172,
+      "wer": 0.8798097039450435,
+      "precision": 0.41186021492323766,
+      "recall": 0.27326916771029747,
+      "f1": 0.31723388677825454,
+      "latency": 1.9043212769227886,
+      "display": "EasyOCR"
+    },
+    {
+      "model": "easyocr",
+      "occlusion_type": "Through_Dust",
+      "n": 25,
+      "cer": 0.6985941362620538,
+      "wer": 0.882033573767479,
+      "precision": 0.4107104907277554,
+      "recall": 0.2606087405036087,
+      "f1": 0.306891058898351,
+      "latency": 1.8343930799991357,
+      "display": "EasyOCR"
+    }
+  ],
+  "by_density": [
+    {
+      "model": "tesseract",
+      "occlusion_density": "0p5pct",
+      "n": 34,
+      "cer": 0.5655428460034218,
+      "wer": 0.6942580980469581,
+      "precision": 0.6337405873864282,
+      "recall": 0.3946409213741138,
+      "f1": 0.46077271502732264,
+      "latency": 0.8407953852934845,
+      "display": "Tesseract 5"
+    },
+    {
+      "model": "tesseract",
+      "occlusion_density": "1p0pct",
+      "n": 45,
+      "cer": 0.5341321421247738,
+      "wer": 0.6607006513140774,
+      "precision": 0.7228642245636648,
+      "recall": 0.5202359123929866,
+      "f1": 0.5855999355798875,
+      "latency": 0.8404474777800108,
+      "display": "Tesseract 5"
+    },
+    {
+      "model": "tesseract",
+      "occlusion_density": "2p0pct",
+      "n": 33,
+      "cer": 0.7179292688368439,
+      "wer": 0.827661444271664,
+      "precision": 0.6032812181941535,
+      "recall": 0.37315510298263105,
+      "f1": 0.4282355341644112,
+      "latency": 0.8185230969710656,
+      "display": "Tesseract 5"
+    },
+    {
+      "model": "easyocr",
+      "occlusion_density": "0p5pct",
+      "n": 34,
+      "cer": 0.7069772425258415,
+      "wer": 0.8868123210977426,
+      "precision": 0.42268547722549205,
+      "recall": 0.25447623348216064,
+      "f1": 0.30551377215708614,
+      "latency": 1.61095822058868,
+      "display": "EasyOCR"
+    },
+    {
+      "model": "easyocr",
+      "occlusion_density": "1p0pct",
+      "n": 25,
+      "cer": 0.6442224583496134,
+      "wer": 0.8790139210175072,
+      "precision": 0.47418509842423234,
+      "recall": 0.343761202371224,
+      "f1": 0.38310055214616484,
+      "latency": 1.9013250720012003,
+      "display": "EasyOCR"
+    },
+    {
+      "model": "easyocr",
+      "occlusion_density": "2p0pct",
+      "n": 12,
+      "cer": 0.8157031398017232,
+      "wer": 0.9600023414118768,
+      "precision": 0.3819025314889966,
+      "recall": 0.2020096271832328,
+      "f1": 0.2448071817478582,
+      "latency": 1.244606366666024,
+      "display": "EasyOCR"
+    }
+  ],
+  "counts": {
+    "tesseract": 212,
+    "easyocr": 123,
+    "doctr": 20,
+    "florence2": 5
+  }
+}

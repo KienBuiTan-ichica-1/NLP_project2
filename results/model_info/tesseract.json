@@ -1,0 +1,14 @@
+{
+  "model": "tesseract",
+  "display_name": "Tesseract 5 (LSTM)",
+  "family": "OCR",
+  "device": "cpu",
+  "load_sec": 0.03404949999821838,
+  "samples": 2000,
+  "completed": 2000,
+  "failures": 0,
+  "python": "3.11.9",
+  "torch": "2.5.1+cu118",
+  "cuda": "NVIDIA GeForce GTX 1650",
+  "timestamp": "2026-12-06 20:36:59"
+}

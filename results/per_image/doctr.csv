@@ -1,0 +1,1263 @@
+model,category,sample_id,occlusion_type,occlusion_density,density_pct,status,prediction,ground_truth,latency_sec,cer,wer,token_precision,token_recall,token_f1,gt_chars,gt_words,pred_chars,pred_words,char_edits,word_edits
+doctr,nontext,Black_Ink__0p5pct__1.tar_1401.0703.gz_rm-12-MAR_5_ori,Black_Ink,0p5pct,0.5,ok,"6
+W
+U-0
+-5
+U-4 ev
+W
+6 -5 4 -3 -2 1
+0 1
+2 3 4
+EnergyleV)
+FIG. 5. Color online Spin-resolved DOS for the d-orbitals of the Fe dopant in bulk GaAs for U = 0 (top panel). and U = 4eV
+(bottom panel). The vertical dashed line at E = 0 denotes the position of the Fermi level.
+2
+dyydy
+V7
+21
+U-0
+d191d,
+dyyids
+U=4 eV
+2
+d, du
+ww
+-6 -5
+-3 -2 1
+0
+1 2 3
+4
+Energy (eV)
+FIG. 6. Color online Spin-resolved DOS for the d-orbitals of the Fe dopant on the (110) GaAs surface for U = 0 (top panel)
+and U =4eV (bottom panel). The vertical dashed line at E = 0 denotes the position of the Fermi level.
+A. Mn dopants on (110) GaAs surface
+We start by discussing the results of TB modeling of a single Mn dopant in GaAs. As we will see in the following,
+our TB model incorporating the impurity d-orbitals reproduces the wellknown features of Mn in the bulk and on the
+surface of GaAs, in agreement with previous studies. However, we also finde ne interesting differences between our
+approach and the classical-spin model2 These differences are mainly relat to the magnetic anisotropy of Mn on
+the surface and in the subsurface layd
+Fig. 0 shows the electronic properties Mn in the bulk (top panels) and on the (110) surface (bottom panels) of
+GaAs Mn introduces three levels in the GaAs gap, with the highest level, which is unoccupied, known as the hole-
+acceptor level. The other two levels are occupied and they lie below the acceptor. The position of the acceptor level
+with respect to the valence band is found at 113 meV for the bulk and at 0.89 eV for the surface dopant. While the
+bulk calculation
+reproduces exactly the experimental valudt (see the discussion about the TB parametrization in
+section ) the surface calculation also gives the position of the acceptor level close to the experimental resultll As
+one can see from Fig Be). the calculated LDOS for the acceptor on the surface shows more concentration of the
+spectral weight on the Mn site compared to the bulk case, which is an indication of a deeper and a more localized
+state. In general, the calculations presented in Fig. 0 support the results of the classical spin modefitz and are in
+good agreement with other theoretical and experimental resultaflt
+We would like to comment on one important feature of the electronic structure of Mn in bulk GaAs, According to
+Fig Da) the three levels introduced by Mn in the bulk GaAs gap
+found to be spread over an energy interval of","6 5 e g t 2g 0 U=0 eV−5 S/ 5 O e D U=4 eV g t 2g 0 −5 −7 −6 −5 −4 −3 −2 −1 0 1 2 3 4 Energy(eV) FIG. 5. Color online – Spin-resolved DOS for the d-orbitals of the Fe dopant in bulk GaAs for U = 0 (top panel) and U = 4 eV (bottom panel). The vertical dashed line at E = 0 denotes the position of the Fermi level. 2 0 −2 dx2−y2+dz2 U=0 V−4 dxy+dyz+dzx e S/ 4 O D U=4 eV dx2−y2+dz2 2 d +d +d xy yz zx 0 −2 −7 −6 −5 −4 −3 −2 −1 0 1 2 3 4 Energy (eV) FIG. 6. Color online – Spin-resolved DOS for the d-orbitals of the Fe dopant on the (110) GaAs surface for U = 0 (top panel) and U = 4 eV (bottom panel). The vertical dashed line at E = 0 denotes the position of the Fermi level. A. Mn dopants on (110) GaAs surface We start by discussing the results of TB modeling of a single Mn dopant in GaAs. As we will see in the following, our TB model incorporating the impurity d-orbitals reproduces the well-known features of Mn in the bulk and on the surface of GaAs, in agreement with previous studies. However, we also ﬁnd some interesting diﬀerences between our approach and the classical-spin model.? These diﬀerences are mainly related to the magnetic anisotropy of Mn on the surface and in the subsurface layers. Fig. 7 shows the electronic properties of Mn in the bulk (top panels) and on the (110) surface (bottom panels) of GaAs. Mn introduces three levels in the GaAs gap, with the highest level, which is unoccupied, known as the hole- acceptor level. The other two levels are occupied and they lie below the acceptor. The position of the acceptor level with respect to the valence band is found at 113 meV for the bulk and at 0.89 eV for the surface dopant. While the bulk calculation reproduces exactly the experimental value? ? ? ? (see the discussion about the TB parametrization in section ), the surface calculation also gives the position of the acceptor level close to the experimental result.? As one can see from Fig. 7(c), the calculated LDOS for the acceptor on the surface shows more concentration of the spectral weight on the Mn site compared to the bulk case, which is an indication of a deeper and a more localized state. In general, the calculations presented in Fig. 7 support the results of the classical spin model? ? and are in good agreement with other theoretical and experimental results.? ? We would like to comment on one important feature of the electronic structure of Mn in bulk GaAs. According to Fig. 7(a) the three levels introduced by Mn in the bulk GaAs gap are found to be spread over an energy interval of ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.531006699995487,0.4809931883102615,0.4011887072808321,0.9002217294900222,0.6032689450222882,0.7224199288256227,4551,673,2423,451,2189,270
+doctr,nontext,Black_Ink__0p5pct__1.tar_1501.00093.gz_carleson_sequences_arxiv_28_ori,Black_Ink,0p5pct,0.5,ok,"BEST CONSTANTS FOR A FAMILY OF CARLESON SEQUENCES
+29
+(L-AL + A)
+(91. )x n-lw
+(0a-1. )e
+(+a1-a)
+(mn)'s
+122 *
+(ena n)'a
+X11)
+2 2L
+FIGURE 2. The optimizer for Aul : normal splits a = de +zt) inside the
+domain; tangential split on the boundary.
+Our recursive construction for ute)
+directly implies that for k = . .2 2-1,
+S = St + jau + Sh(a)A2.
+On the other hand, DgNin = 0, while (7.11) implies 2o = Ei - 8(L2. si)h(L). We can easily
+solve this tridiagonal linear system:
+E = (24*n - k)8(L? - sh(t) +
+(2N+n
+-j)h(sy) lk- -DMA)
+for k = 0, 2 2N+m (where for k = 0 the second sum in brackets is zero j-i by convention). Since
+for any i and j (i- J)A n = 8j - Sis and L2 ai = Ax(2L / An), we have
+2Nen
+Sk = 8(% 1)(2L - An)h(L) + 16
+2 (ay - 1)A(4)4, 2-A4oia -
+ie 1
+j=l
+Setting k = m2"" and 8k = 8, and letting n 1 00, we get
+Smzn 400 16(s - 1)4 2e +. 16 (2- -nxne-fu-xnel,
+L
+which is the same thing as Auy(s) from (LID).
+So far, we have proved that Bqn(ri, 22) > AVETT) for all (21,22) € 9q such that
+VFIT; is a dyadically-rational point in the interval [1,1 LJ. Now, any 8 € (1,L) can be written
+as 8 = litu-eos Sni where each Sn is dyadically-ratiomal, Observe that Bo.e(s,s) is continnous
+on (1,L) as a function of 8, since it is concave on [1,2] by (6.I). Since ALl is also continuous
+on [1, L), we can take the limit in the inequality
+Boslsm.s)> ALte n
+thus completing the proof.","BEST CONSTANTS FOR A FAMILY OF CARLESON SEQUENCES 29 − Figure 2. The optimizer for A : normal splits x = 1(x + x+) inside the L,f 2 domain; tangential split on the boundary. − Our recursive construction for w(k) directly implies that for k = 1, ..., 2N+n 1, n 1 1 Σ = Σ − + Σ + 8h(s ) ∆2. k 2 k 1 2 k+1 k n − On the other hand, Σ = 0, while (7.11)implies Σ = Σ + 8(L2 s2)h(L). We caneasily 2N+n (cid:88) 0 1 (cid:88)1 solve this tridiagonal linear system:   − 2N+n 1 k − − − − − Σ = (2N+n k)8(L2 s2)h(L) + 16∆2 (2N+n j) h(s ) (k j) h(s ) , k 1 n j j j=1 j=1 for k = 0, ..., 2N+m (where for k = 0 the second sum in brackets is zero by convention). Since − − − − for any i and j, (i j)∆ = s s , and(cid:88)L2 s2 = ∆ (2L ∆ )(cid:88), we have n j i  1 n n  − 2N+n 1 k − − − − − Σ = 8(s 1)(2L ∆ )h(L) + 16 (s 1) h(s ) ∆ (s s ) h(s ) ∆ . k k n j j n j k j n (cid:20)j=(cid:90)1 (cid:90) j=1 (cid:21) → ∞ Setting k = m2n and s = s, and letting n , we get k −−−→ − f(L) L − − L − Σ 16(s 1) + 16 (z 1) h(z) dz (z s) h(z) dz , m2n →∞ (cid:0) (cid:1) n L 1 s which is the same thing as A (s) from (4.19). √ L,f (cid:62) ∈ √ So far, we have proved that B (x , x ) A x x for all (x , x ) Ω such that Q,Φ 1 2 L,f 1 2 ∈1 2 Q x x is a dyadically-rational point in the interval [1, L]. Now, any s (1, L) can be written 1 2 as s = lim →∞ s , where each s is dyadically-rational. Observe that B (s, s) is continuous n n n Q,Φ on (1, L) as a function of s, since it is concave on [1, L] by (5.1). Since A is also continuous L,f on [1, L], we can take the limit in the inequality (cid:62) B (s , s ) A (s ), Q,Φ n n L,f n (cid:3) thus completing the proof. ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.5410121000022627,0.4326364692218351,0.6651053864168618,0.6145833333333334,0.41451990632318503,0.49510489510489514,1722,427,1374,288,745,284
+doctr,nontext,Black_Ink__0p5pct__1.tar_1501.00161.gz_note_design_lyap_affine_17_ori,Black_Ink,0p5pct,0.5,ok,"Figure 8: Dissipative
+mechanical xystem.
+150
+-100
+à
+50
+208
+- of IM W V I
+Ed
+er VI R AT Vp Vm
+b) -200
+0
+50
+100
+t
+Figure 9: Reference
+trajectory E4 for the dissipative
+nearby initial
+condition for U: = ua(t).
+mechanical xystem and
+trajectory a with
+trajectory Ed with initial condition
+z(0,0) = (50 0)"" has a maximal
+T4: > 0. In adidition, zul6.3)
+does not arrive at the origin.
+not trivial, in the same
+average inter-jump
+figure, a trajectory of (18) is
+To show that the tracking problem time
+condition
+For this exas zu(0.0) = (51 0)*, Clearly, both
+depicted with the same
+is
+forcing and initial
+trajectorins diverge.
+trajectoryg gple, We derive an explicit
+gays away from the origin, expression for the distance
+with r >
+function. As the reference
+Eciently small,
+we can model the
+such that G(D) = (0) x ler,oc). system with D = (0) x (-3-d
+Then, (3) yields
+dis.y) E min(d(2.y).e
+dlz.w).delz.al),
+with 4ols.s) = inf, vec
+(32)
+1 1(2,0) = inf Gle, J,eD
+di(.z). We will now find explicit U
+infyecl la l ly s, we observe expresions for do and dy. By the 1
+and da(e.s) =
+in C when, firstly,
+obmerration that d(s.w)
+that the infimum is
+sufficiently far from do(z.u) is sufliciently small and
+attained 3 - N which is contained =
+secondly, a - Ea with the
+the origin. Hence,
+we obtain
+reference trajectory
+405.0) E ale-nl
+Now, we compute di(s.y) using that
+(33)
+4lems
+anott Gol
+(34)
+inf 25 1
+(2+ +esya)? (Ua - 21
+18","x x 1 2 u x 1 c k (cid:15) Figure 8: Dissipative mechanical system. 150 x d x 100 50 a) 0 200 x d x 0 b) −200 0 50 100 t Figure 9: Reference trajectory x for the dissipative mechanical system and trajectory x with d nearby initial condition for u = u (t). ﬀ (cid:0) (cid:1) T trajectory x with initial condition x (0, 0) = 50 0 has a maximal average inter-jump time d (cid:0) (cid:1) d τ > 0. In addition, x (t, j) does not arrive at the origin. To show that the tracking problem is d d not trivial, in the same ﬁgure, a trajectory of (18) is depicted with the same forcing and initial T condition x (0, 0) = 51 0 . Clearly, both trajectories diverge. d For this example, we derive an explicit expression for the distance function. As the reference trajectory x stays away from the origin, we can model the system with D = {0} × (−∞, −r], d with r > 0 suﬃciently small, such that G(D) = {0} × [εr, ∞). Then, (3) yields (cid:13)(cid:18) (cid:19)(cid:13) (cid:13)(cid:18) (cid:19)(cid:13) (cid:13) (cid:13) (cid:13) (cid:13) d(cid:13)(x, y) = m(cid:13)in(d0(x, y), d1(x, y), d2(x, y)), (cid:13) (cid:13) (32) (cid:13) (cid:13) (cid:13) (cid:13) x − z x − z with d (x, y) = inf x , d (x, y) = inf x and d (x, y) = 0 zx=zy∈C y − z 1 zx=G(zy),zy∈D y − z 2 y y d (y, x). We will now ﬁnd explicit expressions for d and d . By the observation that d2(x, y) = 1 0 1 0 inf (cid:107)x−z (cid:107)2+(cid:107)y−z (cid:107)2, we observe that the inﬁmum is attained z = x+y, which is contained zx∈C x x x 2 in C when, ﬁrstly, d (x, y) is suﬃciently small and secondly, x = x with the reference trajectory 0 d suﬃciently far from the origin. Hence, we obtain 1 d (x, y) = √ (cid:107)x − y(cid:107). (33) 0 2 (cid:13)(cid:18) (cid:19)(cid:13) Now, we compute d (x, y) using that (cid:13) (cid:13) 1 (cid:13) (cid:13) (cid:13) (cid:13) 2 x − z d (x, y)2 = inf x (34) 1 y − z zx=G(zy),zy∈D y = inf x2 + y2 + (x + εz )2 + (y − z )2. 1 1 2 y2 2 y2 zy2≤−r 18 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.33616710000205785,0.7256857855361596,0.8122362869198312,0.6730038022813688,0.37341772151898733,0.48032564450474907,2807,474,1407,263,2037,385
+doctr,nontext,Black_Ink__0p5pct__1.tar_1501.00179.gz_PersistenceLandscapes_arxiv_v3_20_ori,Black_Ink,0p5pct,0.5,ok,"A PERSISTENCE LANDSCAPES TOOLBOX FOR TOPOLOGICAL STATISTICS
+21
+FIGURE 11. Exact versus grid-based estimate of the persistence landscape. The
+underlying persistence landscape is given by the black lines. The blue dots in
+the x-axis indicate the grid points. The corresponding red dots in the plot of the
+persistence landscape give the values at the grid points. The dashed line is the
+estimated persistence landscape. The blue regions indicate the intersection of the
+cones in which the persistence landscape is guaranteed to be located.
+half the sum of the areas of the rectangles described above. If the grid has size m and there are
+K nonzero persistence landscape functions, then this is bounded by K(m 14.
+Even though the slope of an average landscape may be any real number between -1 and 1, in
+our experience, the slope is often far from the extreme possible values. Therefore the error bounds
+above may be large overestimates.
+7. CONFIGURATION OF THE LIBRARY.
+The Persistence Landscape Toolbox library is a collection of C++ programs. Each file with the
+.cpp extension contains a ready-to use program. For a description of its functionality and required
+parameters, please run the program without any parameters. There is a configure file which needs
+to be present in the folder in which a program is run. This file contains basic configuration
+parameters for the library. In this file pe can set up the constant which represents infinity. The
+of a collection of numbers as described in the Section
+library assumes that the input file con
+To encode infinite intervals, the infinitil have to be changed to a ""magic number"" which is defined
+in the configure file. There one can find various options for what can be done with the infinite
+intervals. This file also allows one to switch the library from the default exact mode to a grid-
+based mode. Ifa grid-based mode is used, the user should set up the parameters of the grid in the
+configuration file.
+8. CONCLUSION
+To conclude, we have provided asymptotically optimal algorithms for computing persistence
+und calculating distances between (average) persistence landscapes.
+landscapes, averaging
+igorithms and demonstrated how they may be used for hypothesis
+We have implemented
+testing and classification. We hope that they will of use to the (topological) data scientist.
+Furthermore, this is not intended to be the end of the story. In future work, we aim to improy
+these algorithms and related software and increase their usefulness.
+APPENDIX A. PERSISTENCE LANDSCAPES FOR BARCODES WITH INFINITE INTERVALS","A PERSISTENCE LANDSCAPES TOOLBOX FOR TOPOLOGICAL STATISTICS 21 Figure 11. Exact versus grid-based estimate of the persistence landscape. The underlying persistence landscape is given by the black lines. The blue dots in the x-axis indicate the grid points. The corresponding red dots in the plot of the persistence landscape give the values at the grid points. The dashed line is the estimated persistence landscape. The blue regions indicate the intersection of the cones in which the persistence landscape is guaranteed to be located. half the sum of the areas of the rectangles described above. If the grid has size m and there are − K nonzero persistence landscape functions, then this is bounded by K(m 1)δ2 . 4 − Even though the slope of an average landscape may be any real number between 1 and 1, in our experience, the slope is often far from the extreme possible values. Therefore the error bounds above may be large overestimates. 7. Configuration of the library. The Persistence Landscape Toolbox library is a collection of C++ programs. Each ﬁle with the .cpp extension contains a ready-to use program. For a description of its functionality and required parameters, please run the program without any parameters. There is a conﬁgure ﬁle which needs to be present in the folder in which a program is run. This ﬁle contains basic conﬁguration parameters for the library. In this ﬁle one can set up the constant which represents inﬁnity. The library assumes that the input ﬁle consists of a collection of numbers as described in the Section . To encode inﬁnite intervals, the inﬁnities have to be changed to a ”magic number” which is deﬁned in the conﬁgure ﬁle. There one can ﬁnd various options for what can be done with the inﬁnite intervals. This ﬁle also allows one to switch the library from the default exact mode to a grid- based mode. If a grid-based mode is used, the user should set up the parameters of the grid in the conﬁguration ﬁle. 8. Conclusion To conclude, we have provided asymptotically optimal algorithms for computing persistence landscapes, averaging them and calculating distances between (average) persistence landscapes. We have implemented these algorithms and demonstrated how they may be used for hypothesis testing and classiﬁcation. We hope that they will of use to the (topological) data scientist. Furthermore, this is not intended to be the end of the story. In future work, we aim to improve these algorithms and related software and increase their usefulness. Appendix A. Persistence landscapes for barcodes with infinite intervals ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.6642102000041632,0.11419190076614374,0.11697247706422019,0.9735576923076923,0.9288990825688074,0.9507042253521126,2741,436,2566,416,313,51
+doctr,nontext,Black_Ink__0p5pct__1.tar_1501.00340.gz_weireg-sp_15_ori,Black_Ink,0p5pct,0.5,ok,"Figure 12: Illustrating a sibling pair n originated at
+gure 11: Illustrating a sibling pair rr originated at
+segment that does require splitting.
+a critical
+itical segment that does not require splitting.
+successive rays along e is upper bounded by 2 (here, 2 is detned as in Lemma 4.3).
+Euclidean distance ls/v""l 1 e from # such that VI is located
+reflected (parallel) rays (making an angle -0.f.)
+Let V1 be the point located on e at
+between u and d"". Let T and r be two critically
+with 7), that originate from points # and Vi respectively.
+pair and all
+If both the rays are incident to the same edge, say e"" of f, we set rr as a sibling
+cross the same edge sequence in the future together with
+*"") be the point at which the ray T (resp. r) is
+the rays between T and r that potentially
+rr is a ray bundle. (See Fig. 11.) Let K (resp.
+across the polygonal domain.
+incideye agnto edge d"". This sibling pair is traced further
+edges of f. we need to find two rays
+Ifh ays in a sibling pair T,r are incident to distinet
+two new sibling pairs which define
+ri.T2 inRIR). to respectively pair up with T and r, for forming need to store an event point in the
+ray bundles. (See Fig. 12.) Further, we also
+the rays 1 and ry
+shortest distance to U if it is via
+two corresponding
+:
+The algorithm to split a sibling pair that
+event heap that corresponds to the current
+discrete wavefront from U is initiated.
+segment is described in Subsection
+At that stage, a
+originates from a critical from a critical source origin of the sibling pair, T1 and T2: of a bundle
+5.2.2 Initiating rays
+There are three cases to consider based on the
+the discrete wavefront from the critical source d on an edge e:
+B that represents originated from some critical segment
+(i) ni.ra have
+(i) ni.r2 have originated from some vertex
+distinct) nodes of a tree of rays, say Tr(w)
+(ii) ri,F2 have originated from (possibly
+since from Proposition 1, a critical point of exit
+along a geodesic path. Since case (ii) is a
+We first rule out case (i) as it cannot occur,
+and a critical point of entry cannot occur in succession handling for case (i).
+critical source in
+greralization of case (i), herewith we explain event
+Let t € Tr(w) be the origin of T1. Note that u may be 10 itself or a distinct
+Tia(w). Let nr be successive rays in R(u) such that r is refracted and r is critically reflected.
+corresponding to critical source #/ is
+Let # be the point at which T is incident to dw"". A node
+initiated from #. Let 0' be the
+Let dw""dm""
+inserted as a child of t in Ta(w): further, a set R(d/) of rays are
+(measured with respect to the vector 7 normal to edge dw"").
+refracted into. Also, let s and n be two vectors in face P"" with
+angle at which r refracts
+and 0' angles with respect to 7. (See Fig. 4.) The
+be the face f onto which ray r is
+origin J such that they respectively make S
+cu.v ,). A ray bundle and a sibling pair
+in R() that subtends the
+distributed in the cone
+rays in R(d) are uniformly
+be the
+originates ray from d and is parallel
+determined: Let r3
+correspondlins to that ray bundle are And let T2 be the ray that
+minimum required angle, 2 with edge e.
+16","(cid:48) v(cid:48) r2 y(cid:48) ef f yr1(cid:48) x(cid:48)(cid:48) v(cid:48)(cid:48) v(cid:48) r2 y(cid:48) l e f(cid:48) yr1(cid:48) (cid:48)(cid:48) v(cid:48)(cid:48) e(cid:48) r1 r e(cid:48)(cid:48) r1 rx r1(cid:48) r2(cid:48) f e(cid:48)(cid:48) x (cid:48) e x v v Figure 11: Illustrating a sibling pair r, r(cid:48) originated at Figure 12: Illustrating a sibling pair r, r(cid:48) originated at a critical segment that does not require splitting. a critical segment that does require splitting. successive rays along e is upper bounded by (cid:15)(cid:48) (here, (cid:15)(cid:48) is deﬁned as in Lemma 4.3). Let y be the point located on e at Euclidean distance (cid:107)y(cid:48)v(cid:48)(cid:48)(cid:107)−(cid:15)(cid:48) from y(cid:48) such that y is located 1 1 between y(cid:48) and v(cid:48)(cid:48). Let r and r(cid:48) be two critically reﬂected (parallel) rays (making an angle −θ (f, f(cid:48)) c with →−v ), that originate from points y(cid:48) and y respectively. 1 If both the rays are incident to the same edge, say e(cid:48)(cid:48) of f, we set r, r(cid:48) as a sibling pair and all the rays between r and r(cid:48) that potentially cross the same edge sequence in the future together with r, r(cid:48) is a ray bundle. (See Fig. 11.) Let x (resp. x(cid:48)(cid:48)) be the point at which the ray r (resp. r(cid:48)) is incident onto edge e(cid:48)(cid:48). This sibling pair is traced further across the polygonal domain. If the rays in a sibling pair r, r(cid:48) are incident to distinct edges of f, we need to ﬁnd two rays r(cid:48) , r(cid:48) in R(κ), to respectively pair up with r and r(cid:48), for forming two new sibling pairs which deﬁne 1 2 two corresponding ray bundles. (See Fig. 12.) Further, we also need to store an event point in the event heap that corresponds to the current shortest distance to v if it is via the rays r(cid:48) and r(cid:48) . 1 2 At that stage, a discrete wavefront from v is initiated. The algorithm to split a sibling pair that originates from a critical segment is described in Subsection . 5.2.2 Initiating rays from a critical source There are three cases to consider based on the origin of the sibling pair, r and r , of a bundle 1 2 B that represents the discrete wavefront from the critical source y(cid:48) on an edge e: (i) r , r have originated from some critical segment 1 2 (ii) r , r have originated from some vertex 1 2 (iii) r , r have originated from (possibly distinct) nodes of a tree of rays, say T (w) 1 2 R We ﬁrst rule out case (i) as it cannot occur, since from Proposition 1, a critical point of exit and a critical point of entry cannot occur in succession along a geodesic path. Since case (iii) is a generalization of case (ii), herewith we explain event handling for case (iii). Let u ∈ T (w) be the origin of r . Note that u may be w itself or a distinct critical source in R 1 T (w). Let r, r(cid:48) be successive rays in R(u) such that r is refracted and r(cid:48) is critically reﬂected. R Let y(cid:48) be the point at which r(cid:48) is incident to v(cid:48)v(cid:48)(cid:48). A node corresponding to critical source y(cid:48) is inserted as a child of u in T (w); further, a set R(y(cid:48)) of rays are initiated from y(cid:48). Let θ(cid:48) be the R angle at which r refracts (measured with respect to the vector →−v normal to edge v(cid:48)v(cid:48)(cid:48)). Let v(cid:48)v(cid:48)(cid:48)v(cid:48)(cid:48)(cid:48) be the face f(cid:48) onto which ray r is refracted into. Also, let →−v and →−v be two vectors in face f(cid:48)(cid:48) with 1 2 origin y(cid:48) such that they respectively make π and θ(cid:48) angles with respect to →−v . (See Fig. 4.) The 2 −−→ rays in R(y(cid:48)) are uniformly distributed in the cone C(y(cid:48), y(cid:48)v(cid:48)(cid:48), →−v ). A ray bundle and a sibling pair 2 corresponding to that ray bundle are determined: Let r be the ray in R(y(cid:48)) that subtends the 3 minimum required angle, (cid:15)(cid:48) with edge e. And let r be the ray that originates from y(cid:48) and is parallel 2 16 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine##",1.0556820000056177,0.5857017927415828,0.6607387140902873,0.8683333333333333,0.7127222982216143,0.782870022539444,4574,731,3127,600,2679,483
+doctr,nontext,Black_Ink__0p5pct__1.tar_1501.00446.gz_superconductor_ver3_1_21_ori,Black_Ink,0p5pct,0.5,ok,"fote
+38 02 04
+a
+(a) Blu = 0.1, T/T, - 1.52,1, (b) Blu = 1, T/T. = 3.2,1,0.89, (e) Blu - oo(j = 0), T/T. =
+0.94,0.76,0.37 (dotted, red, 0.66,0.27 (dotted, red, orange, Ha3S1AATB10S
+orange, green, blue)
+green, blue)
+(dashed, dotted, red, orange,
+green, blue, purple)
+Figure 4. Electric conductivity(a) for three cases B/n - 0.1,1 and 0o(or R = 0)
+(8)
+(s)
+Gu Giz
+(3.28)
+(h.))
+=
+Ga Ga
+We want to relate these Green's functions to the electric (a), thermal (R), thermoelec-
+tric (a,4) conductivities defined as
+(#)-(42)(44.)
+(3.29)
+where Qe is the heat current, Es is an electric field and V,T is a temperature gradient.
+As shown in [2, 3, 23), by taking into account a diffeomorphism invariance, (3.29) can be
+expressed as
+ital"" # uh à ta
+(J4)
+S2 RT
+a1
+(3.30)
+Hunter
+(Ti)- - - H(J.)
+The comparison of (3.28) and (3.30) yields
+(42)- d - HGua-Ga) HGz2 cdadeaoc-ec@ufuell
+i(Guu-Gu)
+Gu
+oT
+(3.31)
+3.3 Electric/thermal/thermoelectric conductivites
+Figure 4 shows examples of electric optical conductivities(e(u) for three cases of B/p:
+21","[σ] [σ] [σ] Re Re Re 2.0 2.0 2.0 1.5 1.5 1.5 1.0 1.0 1.0 0.5 ω/μ 0.5 ω/μ 0.5 ω/β 0.0[0σ] 1 2 3 4 5 0.0[0σ] 1 2 3 4 5 0.00[.σ0] 0.2 0.4 0.6 0.8 1.0 1.2 1.4 Im Im Im 3 3 3 2 2 2 1 ω/μ 1 ω/μ 1 ω/β -0 1 2 3 4 5 -0 1 2 3 4 5 -0 0.2 0.4 0.6 0.8 1.0 1.2 1.4 1 1 1 → ∞ (a) β/µ = 0.1, T/T = 1.52, 1, (b) β/µ = 1, T/T = 3.2, 1, 0.89, (c) β/µ (µ = 0), T/T = c c c 0.94, 0.76, 0.37 (dotted, red, 0.66, 0.27 (dotted, red, orange, 13.2, 3.5, 1, 0.95, 0.7, 0.4, 0.25 orange, green, blue) green, blue) (dashed, dotted, red, orange, green, blue, purple) ∞ Figure 4. Electric conductivity(σ) for three cases β/µ = 0.1, 1 and (or µ = 0) (cid:32) (cid:33) (cid:32) (cid:33) (cid:32) (cid:33) (cid:104) (cid:105) (0) J G G a (cid:104) x (cid:105) = 11 12 x . (3.28) Ttx G21 G22 h(tx0) We want to relate these Green’s functions to the electric (σ), thermal (κ¯), thermoelec- (cid:32) (cid:33) (cid:32) (cid:33) (cid:32) (cid:33) tric (α, α¯) conductivities deﬁned as (cid:104) (cid:105) J σ αT E (cid:104) x (cid:105) = − ∇ x , (3.29) Q α¯T κ¯T ( T )/T x x ∇ where Q is the heat current, E is an electric ﬁeld and T is a temperature gradient. x x x As shown in [2, 3, 23], by taking into account a diﬀeomorphism invariance, (3.29) can be (cid:32) (cid:33) (cid:32) (cid:33) (cid:32) (cid:33) expressed as (cid:104) (cid:105) (0) (0) J σ αT iω(a + µh ) (cid:104) (cid:105) −x (cid:104) (cid:105) = x tx . (3.30) Ttx µ Jx α¯T κ¯T iωh(tx0) The comparison of (3.28) and (3.30) yields (cid:32) (cid:33) (cid:32) (cid:33) − − σ αT iG11 i(G11µ G12) = −ω − − ω − − . (3.31) α¯T κ¯T i(G11µ G21) i(G22 G22(ω=0)+µ( G12 G21+G11µ)) ω ω 3.3 Electric/thermal/thermoelectric conductivites Figure 4 shows examples of electric optical conductivities(σ(ω)) for three cases of β/µ: – 21 – ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.52733330000774,0.832854681217691,0.8409425625920471,0.625,0.16200294550810015,0.2573099415204678,5223,679,1028,176,4350,571
+doctr,nontext,Black_Ink__0p5pct__1.tar_1501.00519.gz_PTChi2_v8_11_ori,Black_Ink,0p5pct,0.5,ok,"12
+).
+50
+0
+50
+50
+-
+x
+4
+500
+n
+0
+50
+U
+50
+500
+2
+0
+X
+Re()
+0.4
+10
+0.2
+S
+20 40
+o
+40 -20
+50
+X
+50
+50 E
+50
+X
+FIG. 4 This figure shows stability analysis and time propagation plots for the bright-bright soliton case with P 4 = 1. The
+placement of the figures follows the same pattern as that of Figure L. Here the parameters common to all plots are di da = 1.
+left contour plot corresponds to max(Re(X) R 1.7055 and more
+details regarding these specific amplitude parameters are shown in the other seven plots. Here we find that as time progresscs
+r - and K - 0.1. The) point C = 0.5, D - 3 from the upper
+behaviour occurring finst nearto the central peak and
+the solution loses its soliton shape with turbulent, symmetry-beaking
+then leaking outward across the N axis.
+leading to a
+D in (29) increase. Here, it is clear that the instability results in the breaking of the parity symmetry,
+5. Bright and Dark-in-Bright solitary Wave
+symmetry-bresking pattern.
+in Section in equations (32)-(35) we choose G(y) = Ky(l - J) and obtain
+For the solutions presented
+By""
+Vi
+-durp?.
+W
+(9 + 1) + 1d2
+Va
+lal r
+a =
+Wi = Krdy jsech(rz) tanh(rr) (1 + 2p a 2p)y
+(3 24)u
+Wz = 2Krdysech(rz)t tanh(rz)
+by choosing W, a as usual. The stability analysis is presented in Figure 5. Similar to the quadratie case, the
+strength of instability increases as A increases and as B increases. The propagation plots in Figure 5 show that the
+concentration at
+peak destabilizes and the amplitude spreads out over the a axis while maintaining some comparatives
+feature appears once again to be amplifed and be distinctly
+the center of the axis. Furthermore. a eymmetry-bresding
+observable at the end of the simulation's S reporting horizon. Solutions (k =0)
+B. Oscillatory
+1. Quadratic oscillatory solution
+(27)-(28) we take G() = KFi(0) similar to the dark-dark soliton case,
+the solutions in Section in equations
+ping the following solutions
+(48)
+2y""
+N - (1
+2ACo#""
+K2 + Idir
+J - ACo
+4d2K C
+Ad2K2(1 2y"")
+5
+Va -
+Co
+Mak? Idar
+-
+-12jn,K cos(r rz) sin(rr)
+A","|)x( V|,|)x( V| C 2 1 ) (mI (cid:104) |)x( W|,|)x( W| |)x(c|,|)x(a| 2 1 |)0,x(u| |)5.6,x(u| |)61,x(u| |)0,x(v| |)5.6,x(v| |)61,x(v| 12 0 5 0.1 2 2 4 0 0 3 −50 0 50 −50 0 50 4 x x 2 500 6 1 0 2 8 0 5 −500 0 D −2 0 2 −50 0 50 Re( ) x (cid:104) 10 0.4 2 5 0.2 1 0 0 0 −50 0 50 −50 0 50 −40 −20 0 20 40 x x x FIG. 4: This ﬁgure shows stability analysis and time propagation plots for the bright-bright soliton case with p = q = 1. The placement of the ﬁgures follows the same pattern as that of Figure 1. Here the parameters common to all plots are d = d = 1, ≈ 1 2 r = 1 and K = 0.1. The point C = 0.5, D = 3 from the upper left contour plot corresponds to max(Re(λ)) 1.7055 and more details regarding these speciﬁc amplitude parameters are shown in the other seven plots. Here we ﬁnd that as time progresses the solution loses its soliton shape with turbulent, symmetry-breaking behaviour occurring ﬁrst nearby the central peak and then leaking outward across the x axis. D in (29) increase. Here, it is clear that the instability results in the breaking of the parity symmetry, leading to a symmetry-breaking pattern. 5. Bright and Dark-in-Bright solitary Wave − For the solutions presented in Section in equations (32)-(35) we choose G(y) = Ky(1 y2) and obtain − − − ω = d r2p2, V = Byq + d r2y2(p + 1)(p + 2) + d K2y2(1 y2)2 1 1 1 1 − −A2 − − − σ = d r2q2, V = y2p q(1 y2) + d r2y2q(q + 1) + 4d K2y2(1 y2)2 2 2 B 2 2 − W = Krd sech(rx) tanh(rx)(1 + 2p (5 + 2p)y2) 1 1 − W = 2Krd sech(rx) tanh(rx)(1 + 2q (3 + 2q)y2) 2 2 by choosing ω, σ as usual. The stability analysis is presented in Figure 5. Similar to the quadratic case, the strength of instability increases as A increases and as B increases. The propagation plots in Figure 5 show that the peak destabilizes and the amplitude spreads out over the x axis while maintaining some comparative concentration at the center of the axis. Furthermore, a symmetry-breaking feature appears once again to be amplifed and be distinctly observable at the end of the simulation’s reporting horizon. B. Oscillatory Solutions (k = 0) 1. Quadratic oscillatory solution For the solutions in Section in equations (27)-(28) we take G(y) = KF (y) similar to the dark-dark soliton case, 1 obtaining the following solutions − − − ω = AC + d K2 + 4d r2, V = 2AC y2 + d K2(1 2y2)2 d K2 (48) 0 1 1 1 0 1 1 C − C − − σ = 0 + 4d K2 + 4d r2, V = 2 0 y2 + 4d K2(1 2y2)2 4d K2 A 2 2 2 A 2 2 − W = 12jrd K cos(rx) sin(rx) j j ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.43144390000088606,0.4403921568627451,0.6378986866791745,0.7686170212765957,0.5422138836772983,0.6358635863586358,2550,533,2013,376,1123,340
+doctr,nontext,Black_Ink__0p5pct__1.tar_1601.00081.gz_paper_LocS2_25_ori,Black_Ink,0p5pct,0.5,ok,"10°
+PEPz WI
+10""
+PzPw + WZ
+109
+Pz
+ur
+a 109
+Vadz 4 IH
+10
+10
+vatie ff
+100
+wrvi * WtH
+107
+02
+0.1
+0.3
+04
+0.5
+06
+Figure 4. Characteristic sample of annihilation channels
+n
+(a) pe
+(b) w-1f
+(c) pp- Vey
+-
+(d) Vector Resonance
+(e) Higgs Resonance
+Figure 5. Examples of classes of processes. Thick lines represent Kaluza-Klein excitations and the
+fermion gauge coupling is marked to highlight its localised feature. eOur complete calculation also
+includes 4-point interactions for the relevant processes.
+th the caveat of the possible Higgs resonance funnel, we could compute (atlats analyt-
+ically and predict for Rouh? as a function of * The result of this calculation is presented in
+Figure 6. As expected, the upper value on * is increased significantly once co-annibilations
+are included. We now have the constraint * S 220 GeV, which translates to Mla2 S 540 GeV.
+à","100 ϕZϕ¯Z → W+W− 10-1 ϕZϕ¯W+ → W+Z 10-2 ϕZϕ¯Z → HH 10-3 ϕZϕ¯Z → W+W∗− 10-4 10-5 ϕZϕ¯+W → ff¯ 10-6 ϕZϕ¯+W → W+H 10-7 0 0.1 0.2 0.3 0.4 0.5 0.6 v Figure 4. Characteristic sample of annihilation channels → → → ∗ (a) ϕϕ¯ V µV µ (b) ϕϕ¯ ff¯ (c) ϕϕ¯ V µV µ (d) Vector Resonance (e) Higgs Resonance Figure 5. Examples of classes of processes. Thick lines represent Kaluza-Klein excitations and the fermion gauge coupling is marked to highlight its localised feature. eOur complete calculation also includes 4-point interactions for the relevant processes. With the caveat of the possible Higgs resonance funnel, we could compute (cid:104)σv(cid:105) analyt- eff ically and predict for Ω h2 as a function of 1 . The result of this calculation is presented in DM R Figure 6. As expected, the upper value on 1 is increased signiﬁcantly once co–annihilations R are included. We now have the constraint 1 ≤ 220 GeV, which translates to m ≤ 540 GeV. R l=2 – 25 – ]bp[ vσ ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine##",0.5727096999908099,0.3109170305676856,0.4577114427860697,0.7236842105263158,0.5472636815920398,0.6232294617563738,1145,201,860,152,356,92
+doctr,nontext,Black_Ink__0p5pct__1.tar_1601.00382.gz_Critical_Layers_and_Turbulence_Paper_June_17_APJ_6_ori,Black_Ink,0p5pct,0.5,ok,"LAYERS AND DISK TURBULENCE
+.
+(a) Single Jump (Vortex Defect)
+(b) Double. Jump (Shear Layer)
+(e) Triple Jump (Asymmetrie Jet)
+-1.45
+-1
+2A
+-1.2
+-1.5
+-1.2
+-1.55
+de -1.4
+21
+-1.4
+dr
+-1.6
+-1.6
+-1.6
+-1.65
+A
+-1.8
+-1.8
+-1.7
+1
+-1.75
+-1
+Figure 1. The total shear profile (dmldz = -30,/2 + dV,/de) of the two barotropic velocity fields detailed in Section % The ""vortex
+step"", (b) the ""shear TA and (c) the gymmetric jet"". The shear is scaled in units of S while the radial length * scaled to the
+box scale L. Note that shear fields sh
+dashed horizontal line in panel (a). The deviation from Keplerian shear prolile shown in made panel is anti-cyclonic while in panel a it is
+include the hackground Keplerian state (-
+which is indicated for reference
+the
+anti-cyclonic in the region -A- < E < 0 provided W < 0 and it is cyclonic for 0 < * < A+ provided W >0.","Critical layers and disk turbulence 7 −1 (a) Single Jump (Vortex Defect) −1.45 (b) Double Jump (Shear Layer) −1 (c) Triple Jump (Asymmetric Jet) ∼ 2∆ −1.2 −1.5 −1.2 −1.55 dv −1.4 ∼ ωa −1.4 ∼ ∆+ ∼ ωa+ 0 −1.6 dx −1.6 ∼ −ωa −1.6 −1.65 ∼ ωa ∼ ∆− −1.8 −1.7 −1.8 ∼ ωa− −2 −1 0 1 −1.75 −2 −1 0 1 −1 0 1 x − Figure 1. The total shear proﬁle (dv /dx = 3Ω /2 + dV /dx) of the two barotropic velocity ﬁelds detailed in Section : (a) The “vortex 0 0 0 step”, (b) the “shear layer”, and (c) the “asymmetric jet”. The shear is scaled in units −of Ω0 while the radial length x is scaled to the box scale L. Note that all shear ﬁelds shown include the background Keplerian state (= 3Ω /2) which is indicated for reference by the 0 dashed horizontal line in panel (a). The deviation from Keplerian shear proﬁle shown in panel (b) is anti-cyclonic while in panel (c) it is − − − anti-cyclonic in the region ∆ < x < 0 provided ω < 0 and it is cyclonic for 0 < x < ∆+ provided ω+ > 0. a a ##LTFigure##",0.3229532000113977,0.3725888324873096,0.569377990430622,0.691358024691358,0.5358851674641149,0.6037735849056604,985,209,846,162,367,119
+doctr,nontext,Black_Ink__0p5pct__1.tar_1601.00476.gz_McLenaghanKoenig_1_3_ori,Black_Ink,0p5pct,0.5,ok,"400 350
+a
+300
+-
+250
+2.5
+200
+150
+100
+5o
+50
+400 500 600 700 800 900 1000 1100
+Wavelenoth (nm)
+250
+(b)
+200
+3.5
+150
+2,5
+100
+1.5
+50
+0.5
+100 150 200
+100
+-50
+Input tpulselengthth)
+400 500 600 700 800 900 1000 1100
+pulse length(is)
+Wavelength (nm)
+FIG. 4. Simulations of pulse propagation: Optimum chirp as
+a function of (a,b): soliton order N (e.d): input pulse length
+FIG. 5. Spectral density of the visible and IR spectrum as
+the input chirp is varied for (a) fiber 1 (L=81 mm, N=2.25,
+for (a.c): fiber 1, (b.d): fiber 2.
+T=126), (b) fiber 2 (L=5mm, N=2.11, 7=7
+the evolution of RR.
+In the experiments we use short pulses centered at
+f
+000
+ponm with a bandwidth of over 200 nm from a mode-
+DE -
+3000
+Mocked TiSapphire laser (Rainbow, FemtoSource GmBH).
+d F
+2000
+These are coupled into the two photonic crystal fibers
+00
+(PCFs). The PCFS are typically around L=5n mm in
+ne
+40
+woupedoIN')
+inputpuhe depi)
+length as the pulses evolve over yet shorter distances.
+The input pulse lies in the anomalous dispersion region
+FIG. 6. Resonant radiation signal strength as a function of
+of the PCFs which, in the absence of higher order effects,
+the input pulse chirp. (a) fiber 1 (L=8: mm/10mm (red cir-
+allows for soliton formation. The PCF output in the
+cles/ blue diamonds), N=2.25, T=121 fs), (b) fiber 2 (L=5mm,
+visible and IR is measured using a CCD spectrometer
+N=2.11, T=7 fs).
+(AvaSpee, Avantes BV).
+The variation in input pulse length and chirp is achieved
+by inserting glass elements in the beam path. Negative
+creasing propagation distance for the RR generated at
+dispersion can be added by increasing the number of re-
+the compression point. For large pulse chirps the GVD
+flections from a pair of double chirped mirrors (DCMs).
+is unable to compensate the chirp and the pulse does not
+The minimum pulse length (FWHM) used is 76 for the
+compress fully in the fiber. Hence the output spectrum
+unchirped pulse. Additional data is taken with a 12fs
+is narrow and the RR negligible. As the chirp decreases
+pulse. The typical average input power was 100mW.
+the pulse is able tafully compress at the end of theliber
+The coupling into the PCFS is around 25% but varies
+spectral broadening of the PI nd
+and we observe
+between fiber samples. The pulse chirp C leads to an
+the initial generation of the RR in the fiber output-""Fur-
+increase in the pulse length and a variation in the in-
+ther decrease of the chirp moves the compression point
+stantancous frequency across the pulse. It is given by
+towards the input end of the fiber. The spectral broaden-
+C = E. (Idal, se) + D2DCM: where (), and :e are the
+ing reduces as the pulse has temporally expanded again
+GVD and path distances through each dispersive element
+by the time it reaches the output. The distance propa-
+C before the fiber and DaDcM is the negative group delay
+gated by the RR increases and as in the simulation plots
+dispersion (GDD) of the DCMs.
+we see it forming an isolated peak at a fixed wavelength.
+The contour plots in Fig. 5 show how the pulse and
+Having seen that we can use the chirp to investigate
+RR spectra vary as the input chirp is changed for the two
+spectral evolution we now look at the impact of chirp on
+fibers used in the experiments. RR peaks are measured at
+the generation efficiency of RR. We expect the RR to be
+about 480nm (fiber 1) and 510nm (fiber 2). The plots are
+generated only during pulse compression and to propa-
+qualitatively similar to those in Fig. 2 showing spectral
+gate after this with little change in energy. Therefore,
+evolution as a function of propagation distance. How-
+the total amount of RR generated should not depend on
+ever, in this case an increasing pulse chirp corresponds
+where the pulse compresses. However, in the simulations
+to compression further along the fiber and hence a de","4 (a) (b) FIG. 4. Simulations of pulse propagation: Optimum chirp as a function of (a,b): soliton order N ,(c,d): input pulse length FIG. 5. Spectral density of the visible and IR spectrum as for (a,c): ﬁber 1, (b,d): ﬁber 2. the input chirp is varied for (a) ﬁber 1 (L=8 mm, N=2.25, τ=12 fs), (b) ﬁber 2 (L=5 mm, N=2.11, τ=7 fs). the evolution of RR. In the experiments we use short pulses centered at 800 nm with a bandwidth of over 200 nm from a mode- locked Ti:Sapphire laser (Rainbow, FemtoSource GmBH). These are coupled into the two photonic crystal ﬁbers (PCFs). The PCFs are typically around L=5 mm in length as the pulses evolve over yet shorter distances. The input pulse lies in the anomalous dispersion region of the PCFs which, in the absence of higher order eﬀects, FIG. 6. Resonant radiation signal strength as a function of allows for soliton formation. The PCF output in the the input pulse chirp. (a) ﬁber 1 (L=8 mm/10 mm (red cir- visible and IR is measured using a CCD spectrometer cles/ blue diamonds), N=2.25, τ=12 fs), (b) ﬁber 2 (L=5 mm, (AvaSpec, Avantes BV). N=2.11, τ=7 fs). The variation in input pulse length and chirp is achieved by inserting glass elements in the beam path. Negative dispersion can be added by increasing the number of re- creasing propagation distance for the RR generated at ﬂections from a pair of double chirped mirrors (DCMs). the compression point. For large pulse chirps the GVD The minimum pulse length (FWHM) used is 7fs for the is unable to compensate the chirp and the pulse does not unchirped pulse. Additional data is taken with a 12fs compress fully in the ﬁber. Hence the output spectrum pulse. The typical average input power was 100mW. is narrow and the RR negligible. As the chirp decreases The coupling into the PCFs is around 25% but varies the pulse is able to fully compress at the end of the ﬁber between ﬁber samples. The pulse chirp C leads to an and we observe the spectral broadening of the pulse and (cid:80) increase in the pulse length and a variation in the in- the initial generation of the RR in the ﬁber output. Fur- stantaneous frequency across the pulse. It is given by ther decrease of the chirp moves the compression point | | C = ( β z ) + D , where (β ) and z are the towards the input end of the ﬁber. The spectral broaden- e 2 e e 2DCM 2 e e GVD and path distances through each dispersive element ing reduces as the pulse has temporally expanded again e before the ﬁber and D is the negative group delay by the time it reaches the output. The distance propa- 2DCM dispersion (GDD) of the DCMs. gated by the RR increases and as in the simulation plots The contour plots in Fig. 5 show how the pulse and we see it forming an isolated peak at a ﬁxed wavelength. RR spectra vary as the input chirp is changed for the two Having seen that we can use the chirp to investigate ﬁbers used in the experiments. RR peaks are measured at spectral evolution we now look at the impact of chirp on about 480nm (ﬁber 1) and 510nm (ﬁber 2). The plots are the generation eﬃciency of RR. We expect the RR to be qualitatively similar to those in Fig. 2 showing spectral generated only during pulse compression and to propa- evolution as a function of propagation distance. How- gate after this with little change in energy. Therefore, ever, in this case an increasing pulse chirp corresponds the total amount of RR generated should not depend on to compression further along the ﬁber and hence a de- where the pulse compresses. However, in the simulations ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",0.8253092000086326,0.45225574314973704,0.5802469135802469,0.861764705882353,0.904320987654321,0.8825301204819277,3613,648,3794,680,1634,376
+doctr,nontext,Black_Ink__0p5pct__1.tar_1701.00342.gz_fhn-lif-final_3_ori,Black_Ink,0p5pct,0.5,ok,"O0
+(a)
+This way, we are able to map out the regions of existence
+of the different dynamical patterns.
+III. SPOTS AND RING PATTERNS
+In this section, we focus on chimera states of spot and
+ring type in both FHN and LIF models.
+EC
+A. FitaHlugh-Nagumor Spots and ring patterns
+(b)
+%
+22
+In the 100 x 100 FHN system described by Eqs. (2)
+and (3), we observe various chimera regions in the pa-
+rameter space spanned by the coupling radius r € [1,49)
+and coupling phase P € (0,2#). A complete scan of
+the parameter space and several enlargements can be
+found in Appendix Here, we will focus on the range
+FIG. 2: (Color online) FHN system: Chimera state of (a)
+incoherent-spot and (b) coherent-spot type. The left panels
+P € [13, 1.65).
+An example for a single-headed incoherent spot sur-
+depict a snapshot of the activator variable Zij at t = 2000.
+The center and right panels show the mean phase velocity Wij
+rounded by coherent oscillators is shown in top panel
+of Fig. 2(a). The left, center, and right palels depiet
+and a horizontal cut of whij Coupling parameters: (a) r = 33,
+P - #/2 0.2 and (b) r = 42, P i= #/2. Other parameters:
+snapshot of Kijs the mean phase velocity wlije where the
+- 0.1, a = 0.5, and € = 0.05.
+average is computed over 1000 time units, and a horizon-
+tal cut of Wiy through the center of the spot, respectively.
+The latter exhibits the typical arc-shape profile of a
+(a),
+1.49
+chimera state. When the spots deform to a square shape,
+the maximum of the wty's is less pronounced and be-
+40-
+1.47
+comes a plateau (not shown). The spots and the squares
+1.45
+grow when the coupling radius r increases, as shown in
+ul
+30-
+Fig. 3(a) for all observed spots. The color code refers to
+143
+different choices of p. We observe two different domains
+20-
+1.41
+of large and small coupling radii. These correspond to
+different areas in parameter space, which support spot
+1.39
+chimeras, see Appendix In the range 20 S r S 30 the
+10-
+1.37
+spot patterns lose their stability in space, wander around
+the grid in an unpredictable way, change their shape over
+1.35
+time or even split into pieces and reemerge after some
+50
+30
+20
+10
+time.
+Another chimera spot pattern again found as a single-
+(b)
+headed and multi-headed version is a spot with a coher-
+1.63
+ent center. An example is shown in the bottom panel of
+25.
+Fig. 2(b). As in the previous example, the sny-values are
+161
+lower in the coherent area than in the incoherent region
+20-
+(middle panel). Furthermore, the section of the mean
+1.59
+phase velocities (right panel) has a shape similar to in-
+15-
+coherent spot type and many other chimera patterns in
+1.57
+one dimension. This state can also be found with two
+coherent heads (not shown). The size of the coherent
+10
+1.55
+n Fig. 3(b). We observe only a weak
+region is depit
+dependence on fd coupling radius r, while the coupling
+1.53
+phase P has a stronger effect. Compared to the incoher-
+45
+50
+30
+35
+40
+ent spot chimeras, the size increases with decreasing P.
+In some cases, we observe that at the opposite side of the
+coherent region of the torus, a spiral can form, see Ap-
+FIG. 3: (Color online) FHN system: Radius P of the spot-like
+pendix for an example. The radius of the spiral increases
+chimera states, (a) incoherent spot and (b) coherent spot,
+in dependence on the coupling radius for different coupling
+with the coupling radius (not shown).
+phases P given as color code. The error bars indicate an uncer-
+Between regions of spots (see Appendix ) and fully syn-
+tainty of (a) Ap - 0.3 and (b) Ap F 0.5 in the measurements
+chronous solutions, we observe that ring chimeras can be
+of the radii. Parameters as in Fig. 2.
+found for P < 1.35, see Fig. 4. The label ""ring chimera""
+refers to the dip in the mean phase velocity Wij in the cen-
+ter of the incoherent ring that can reach the level of the","4 This way, we are able to map out the regions of existence of the diﬀerent dynamical patterns. III. SPOTS AND RING PATTERNS In this section, we focus on chimera states of spot and ring type in both FHN and LIF models. A. FitzHugh-Nagumo: Spots and ring patterns × In the 100 100 FHN system described by Eqs. (2) and (3), we observe various chimera regions in the pa- ∈ rameter space spanned by the coupling radius r [1, 49] ∈ and coupling phase ϕ [0, 2π). A complete scan of the parameter space and several enlargements can be found in Appendix . Here, we will focus on the range ∈ FIG. 2: (Color online) FHN system: Chimera state of (a) ϕ [1.3, 1.65]. incoherent-spot and (b) coherent-spot type. The left panels An example for a single-headed incoherent spot sur- depict a snapshot of the activator variable x at t = 2000. ij rounded by coherent oscillators is shown in the top panel The center and right panels show the mean phase velocity ω ij of Fig. 2(a). The left, center, and right panels depict a and a horizontal cut of ω . Coupling parameters: (a) r = 33, − ij snapshot of xij, the mean phase velocity ωij, where the ϕ = π/2 0.2 and (b) r = 42, ϕ = π/2. Other parameters: average is computed over 1000 time units, and a horizon- σ = 0.1, a = 0.5, and (cid:15) = 0.05. tal cut of ω through the center of the spot, respectively. ij The latter exhibits the typical arc-shape proﬁle of a chimera state. When the spots deform to a square shape, the maximum of the ω ’s is less pronounced and be- ij comes a plateau (not shown). The spots and the squares grow when the coupling radius r increases, as shown in Fig. 3(a) for all observed spots. The color code refers to diﬀerent choices of ϕ. We observe two diﬀerent domains of large and small coupling radii. These correspond to diﬀerent areas in parameter space, which support spot ≤ ≤ chimeras, see Appendix . In the range 20 r 30 the spot patterns lose their stability in space, wander around the grid in an unpredictable way, change their shape over time or even split into pieces and reemerge after some time. Another chimera spot pattern – again found as a single- headed and multi-headed version – is a spot with a coher- ent center. An example is shown in the bottom panel of Fig. 2(b). As in the previous example, the ω -values are ij lower in the coherent area than in the incoherent region (middle panel). Furthermore, the section of the mean phase velocities (right panel) has a shape similar to in- coherent spot type and many other chimera patterns in one dimension. This state can also be found with two coherent heads (not shown). The size of the coherent region is depicted in Fig. 3(b). We observe only a weak dependence on the coupling radius r, while the coupling phase ϕ has a stronger eﬀect. Compared to the incoher- ent spot chimeras, the size increases with decreasing ϕ. In some cases, we observe that at the opposite side of the coherent region of the torus, a spiral can form, see Ap- FIG. 3: (Color online) FHN system: Radius ρ of the spot-like pendix for an example. The radius of the spiral increases chimera states, (a) incoherent spot and (b) coherent spot, with the coupling radius (not shown). in dependence on the coupling radius r for diﬀerent coupling Between regions of spots (see Appendix ) and fully syn- phases ϕ given as color code. The error bars indicate an uncer- chronous solutions, we observe that ring chimeras can be tainty of (a) ∆ρ = 0.3 and (b) ∆ρ = 0.5 in the measurements found for ϕ < 1.35, see Fig. 4. The label “ring chimera” of the radii. Parameters as in Fig. 2. refers to the dip in the mean phase velocity ω in the cen- ij ter of the incoherent ring that can reach the level of the ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",1.0421932999888668,0.21458998935037274,0.30101302460202606,0.8780141843971632,0.8958031837916064,0.8868194842406878,3756,691,3817,705,806,208
+doctr,nontext,Black_Ink__0p5pct__1.tar_1701.00433.gz_CHJT2017-final_22_ori,Black_Ink,0p5pct,0.5,ok,"MMCC, 200 cells
+CCL, 200 cells
+Reference
+2950
+C 2900
+8 2850
+2800
+X
+0.2
+MMCC, 200 cells
+CCL, 200 cells
+0.15
+Reference
+0.1
+0.05
+0
+-0.05
+-0.1
+-0.15
+4.5
+3.5
+2.5
+3
+-0.2
+2
+1.5
+0.5
+X
+Mie-Griineisen EOS. The density and Sys are shown for MMCC
+problem with the
+Figure 10: Wilkins'
+and CCL with 200 cells.
+23","MMCC, 200 cells CCL, 200 cells Reference 2950 2900 2850 2800 1 2 3 4 x 0.2 MMCC, 200 cells 0.15 CCL, 200 cells Reference 0.1 0.05 0 0.05 0.1 0.15 0.2 0.5 1 1.5 2 2.5 3 3.5 4 4.5 x Figure 10: Wilkins’ problem with the Mie-Gru¨neisen EOS. The density and s are shown for MMCC xx and CCL with 200 cells. 23 )3m/gk(ytisneD )aPG( s xx ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.5322034999990137,0.8844399391789154,0.8584474885844748,0.85,0.2328767123287671,0.3655913978494624,1973,219,298,60,1745,188
+doctr,nontext,Black_Ink__1p0pct__1.tar_1801.00372.gz_Optimal_Timing_to_Trade_15_ori,Black_Ink,1p0pct,1.0,ok,"3.6
+2.7
+3.4
+2.6
+Exercise Region
+Conliquation Region
+3.2
+E 2.5
+a 2.4
+3
+Continuation Region
+Exercise Region
+2.8
+2.3
+2.6
+2.2
+0.4
+0.6
+0.8
+0.4
+0.2
+0.6
+0.8
+0
+time
+time
+(a)
+(b)
+3.4
+3.4
+3.3
+3.3
+Exercise Region
+Exercise Region
+3.2
+3.2
+E 3.1
+3.1
+3
+3
+Region
+Continuation Region
+2.9
+2.9
+2.8
+2.8
+2.7
+2.7
+0.2
+0.4
+0.6
+0
+0.8
+0.2
+0.4
+0.6
+0.8
+time
+time
+(c)
+(d)
+Figure 3: Optimal boundaries for selling stock under two-point discrete distribution (a & b), normal
+distribution (c) and double exponential distribution (d). Parameters for each plot as follows: (n)
+6a = -04 = 0.1,pu = Pa i= 0.5; (b) Ou = -ba = 2.Pu = Pd = 0.5; (c) i = 0,ap = 0.2; (d) 0 = 0.pi =
+P2 = 0.5,A = X2 = 10. Common parameters: So = 2.72(Xo = 1),r = 0.1,1 T = 1,T = 1.1,0 = 0.4.
+16","3.6 2.7 3.4 Exercise Region 2.6 Continuation Region 3.2 2.5 3 2.4 Continuation Region Exercise Region 2.8 2.3 2.6 2.2 0 0.2 0.4 0.6 0.8 0 0.2 0.4 0.6 0.8 time time (a) (b) 3.4 3.4 3.3 3.3 Exercise Region Exercise Region 3.2 3.2 3.1 3.1 3 3 Continuation Region Continuation Region 2.9 2.9 2.8 2.8 2.7 2.7 0 0.2 0.4 0.6 0.8 0.2 0.4 0.6 0.8 time time (c) (d) Figure 3: Optimal boundaries for selling stock under two-point discrete distribution (a & b), normal distribution (c) and double exponential distribution (d). Parameters for each plot as follows: (a) − − δ = δ = 0.1, p = p = 0.5; (b) δ = δ = 2, p = p = 0.5; (c) µ = 0, σ = 0.2; (d) θ = 0, p = u d u d u d u d D 1 p = 0.5, λ = λ = 10. Common parameters: S = 2.72(X = 1), r = 0.1, T¯ = 1, T = 1.1, σ = 0.4. 2 1 2 0 0 16 ecirp kcots ecirp kcots ecirp kcots ecirp kcots ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.3989002000016626,0.6852207293666027,0.6158940397350994,0.8311688311688312,0.423841059602649,0.5614035087719298,2084,302,735,154,1428,186
+doctr,nontext,Black_Ink__1p0pct__10.tar_1401.6078.gz_wess_zumino2301_12_ori,Black_Ink,1p0pct,1.0,ok,"0.5,
+0.45
+04
+0.35
+ON
+0.25
+0.2
+0.15
+0.1
+0.05
+0.5
+1.5
+0.5
+ViV
+Figure 5. Representative trajectories from a particular surface of constant energy density fixed
+outside of the the visible area. The blue solid lines are trajectories for the U = 40MA case and the red
+dotted lines are for the U E 10M, case. We see that while slow-roll is a good approximation these
+lines are almost identical when plotted on the rescaled (e/e,a/e) axis, but diverge as slow-roll ends.
+Inflation also ends in different positions for the two cases.
+The resultant distributions for Tls and r for the U = 40M/MA and e i= 10MM cases are
+plotted in Fig. 6, respectively, where roughly 1000 initial conditions are drawn from each of
+the prior distributions (the results are presented in histogram form, and 80 the vertical axis
+represents the number of points in each bin, rather than the normalised probability distribu-
+tion). One can see in both cases that the bulk of the probability distribution corresponds to
+values of r disfavoured by Planck. However, in the e = 40M, case there is significant weight
+close to the preferred region.
+It is an interesting question how to interpret these results. First we should note that we
+have effectively marginalised over the amplitude of the scalar power spectrum, since we have
+fixed this by implicitly normalising A. This is true also of previous statistical studies [32, 39],
+and in reality there is a distribution of amplitudes as well as of Hla and r given fixed model
+parameters. This makes it difficult to directly interpret the plotted distributions. Moreover,
+even if we were to take the distributions at face value, it is still an open question when to
+prefer one case overa apther. For example, comparing the U = 10MH and U = 40Ma cases it
+bility in the U = 40M, case is close to the observationally preferred
+is clear more of t
+ever, the U = 10Mpi case has a small probability to get right in the
+values of Tha and
+ed (n..r) region. We might consider therefore not weighting all initial
+middle of the pl
+conditions equally, but preferring those that get closer to the the preferred observational
+values of Nla and r, and thus deriving some ultimate measure of the goodness of the model.
+Though that is beyond the scope of the present work. On the other hand, if we simply
+required the majority of the probability as plotted; tol kithin the preferred (na.r) region,
+it is clear that neither value of U could be considere
+- with observations.
+Before concluding this Section, we re-emphas
+Sint that, in this model, trajec-
+tories that begin their evolution in the quartic regine ofthe potential may plausibly find
+13","Figure 5. Representative trajectories from a particular surface of constant energy density ﬁxed outside of the the visible area. The blue solid lines are trajectories for the v = 40M case and the red pl dotted lines are for the v = 10M case. We see that while slow-roll is a good approximation these pl lines are almost identical when plotted on the rescaled (ψ/v, σ/v) axis, but diverge as slow-roll ends. Inﬂation also ends in diﬀerent positions for the two cases. The resultant distributions for n and r for the v = 40M and v = 10M cases are s pl pl plotted in Fig. 6, respectively, where roughly 1000 initial conditions are drawn from each of the prior distributions (the results are presented in histogram form, and so the vertical axis represents the number of points in each bin, rather than the normalised probability distribu- tion). One can see in both cases that the bulk of the probability distribution corresponds to values of r disfavoured by Planck. However, in the v = 40M case there is signiﬁcant weight pl close to the preferred region. It is an interesting question how to interpret these results. First we should note that we have eﬀectively marginalised over the amplitude of the scalar power spectrum, since we have ﬁxed this by implicitly normalising A. This is true also of previous statistical studies [32, 39], and in reality there is a distribution of amplitudes as well as of n and r given ﬁxed model s parameters. This makes it diﬃcult to directly interpret the plotted distributions. Moreover, even if we were to take the distributions at face value, it is still an open question when to prefer one case over another. For example, comparing the v = 10M and v = 40M cases it pl pl is clear more of the probability in the v = 40M case is close to the observationally preferred pl values of n and r. However, the v = 10M case has a small probability to get right in the s pl middle of the preferred (n , r) region. We might consider therefore not weighting all initial s conditions equally, but preferring those that get closer to the the preferred observational values of n and r, and thus deriving some ultimate measure of the goodness of the model. s Though that is beyond the scope of the present work. On the other hand, if we simply required the majority of the probability as plotted to be within the preferred (n , r) region, s it is clear that neither value of v could be considered consistent with observations. Before concluding this Section, we re-emphasize the point that, in this model, trajec- tories that begin their evolution in the quartic regime of the potential may plausibly ﬁnd – 13 – ##LTFigure##",0.4815049999888288,0.09789156626506024,0.20507399577167018,0.8741865509761388,0.8520084566596194,0.8629550321199143,2656,473,2641,461,260,97
+doctr,nontext,Black_Ink__1p0pct__10.tar_1401.6185.gz_v2lbstrong_10_ori,Black_Ink,1p0pct,1.0,ok,"90°
+10-1
+60°
+SAE RAuE
+30°
+2 1 10-2
+013 0°
+m/2
+-30°
+E 10r-3
+a
+-60P e
+*/2
+-900 10 -
+10-2 10-
+10-
+10- 10-4 10-3 10-2 10-1
+m1 RV]
+mL leV]
+10-1 10-3 10-2 10-1
+m1 (eV] Scatter plot points in the planes 5 - m1 (left), Mee TI1 (center),
+for NELe = 10- (red),
+thermal leptogresie
+Figure 1: NO case.
+satisfying succem ta strong vertical gray band is the Planck m111 up
+013 = m1 (right)
+anels the
+for Mg = 2 and the red solid lin
+10-2 (green) and 10-3 (blu). Inl a
+bound eq. (3). In the left panel points are plotted
+While the points in the
+the analytic lower bound mt(8) (cf. eq. (25)) for NBL = 10-1
+random values of the three mixing
+left and central panels have been obtained for uniform
+they have been left free
+generated within the 3a ranges eq: (6), in the right panel
+angles (the horizontal band indicates the 30 range in eq. (6) for 813). In the central panel the
+vertical lines indicate the m1 values above which 99% of scatter plot points are found (see
+central panel in Fig. 4).
+the lower bound, we performed a scatter plot anlysion the space of the 13 parameters
+hown in Fig. 1. for three values
+(mis 6 in U,6 in 92) for Ma = 1,2,5,1 10. The results
+the red, green and blue poiuts). One can see that
+10-1,10-3, 10- (respectively
+different values of 5 are
+of NLL il
+values of m1 in the left panel at
+the red points with the red
+10-1 the minimum
+for NRE =
+analytic estimation (one has to compare
+much higher than the is due to the fact that the lower bound is saturated for very special
+maxiill are as close as possible to the maximum value
+solid line). The reason
+too much the CP asymmetry E2r needed to have
+choices of a such that maxif,ll-
+Ma but at the same time not to suppress by Fig. 2 where in the three panels we have
+leptogenesis. This is confirmed
+I9T,I and j9l for Ma il 2. We have made ageund
+search (by
+successful
+plotted Bar E ear/E(Ma): managing to find a point (the red diamois here m1 is very
+reduced since it corresponds
+fine-tuning the parameters)
+close to the lower bound. For this point Bar gets considerably
+becomes negligible
+where the term X Vmi in the flavoured decay parameters
+condition, basically the
+to a situation thermal condition is satisfied for a very special
+side and fal-1al
+and the strong terms X Vmi: VKir are neglected in the right-hand
+suppression.
+eq. (22) when the
+become maximal, that leads to a CP asymmetry
+angles to vary within the
+a scatter plot letting the mixing
+We have also perfiopmed
+11","− − Figure 1: NO case. Scatter plot points in the planes δ m (left), m m (center), 1 ee 1 − − θ m (right) satisfying successful strong thermal leptogenesis for Np,−i = 10 1 (red), 13 1 B L − − 10 2 (green) and 10 3 (blu). In all panels the vertical gray band is the Planck m upper 1 bound eq. (3). In the left panel points are plotted for M = 2 and the red solid line is Ω − the analytic lower bound mlb(δ) (cf. eq. (25)) for Np,−i, = 10 1. While the points in the 1 B L left and central panels have been obtained for uniform random values of the three mixing angles generated within the 3σ ranges eq. (6), in the right panel they have been left free (the horizontal band indicates the 3 σ range in eq. (6) for θ ). In the central panel the 13 vertical lines indicate the m values above which 99% of scatter plot points are found (see 1 central panel in Fig. 4). the lower bound, we performed a scatter plot analysis in the space of the 13 parameters (m , 6 in U, 6 in Ω) for M = 1, 2, 5, 10. The results are shown in Fig. 1. for three values 1 Ω − − − of Np,−i = 10 1, 10 2, 10 3 (respectively the red, green and blue points). One can see that B L − for Np,−i = 10 1 the minimum values of m in the left panel at diﬀerent values of δ are B L 1 much higher than the analytic estimation (one has to compare the red points with the red solid line). The reason is due to the fact that the lower bound is saturated for very special | | | | choices of Ω such that max[ Ω2 ], max[ Ω2 ] are as close as possible to the maximum value 11 21 M but at the same time not to suppress too much the CP asymmetry ε needed to have Ω 2τ successful leptogenesis. This is conﬁrmed by Fig. 2 where in the three panels we have ≡ | | | | plotted β ε /ε¯(M ), Ω2 and Ω2 for M = 2. We have made a focused search (by 2τ 2τ 2 11 22 Ω ﬁne-tuning the parameters) managing to ﬁnd a point (the red diamond) where m is very 1 close to the lower bound. For th√is point β gets considerably reduced since it corresponds 2τ ∝ to a situation where the term m in the ﬂavoured decay parameters becomes negligible 1 and the strong thermal co√nditio√n is satisﬁed for a very special condition, basically the ∝ | | | | eq. (22) when the terms m , K are neglected in the right-hand side and Ω , Ω 1 1τ 11 21 become maximal, that leads to a CP asymmetry suppression. We have also performed a scatter plot letting the mixing angles to vary within the 11 ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine##",1.056588899999042,0.500804505229284,0.6563706563706564,0.7698924731182796,0.6911196911196911,0.7283825025432351,2486,518,2438,465,1245,340
+doctr,nontext,Black_Ink__1p0pct__10.tar_1401.6196.gz_paper_23_ori,Black_Ink,1p0pct,1.0,ok,"MICHAILOVICH. AND Y. RATHI
+Q. ZHOU, 0.
+A4 ODFS: bs 3000 s/ /mm
+24
+A3 OOFS > 1000 s/mm""
+FAmage taial
+A2
+byimage (axiaf)
+A1
+2
+B4 OOFS 3000 /mm""
+B3 OOFs: - 1000 mm""
+FAimage (coronal)
+B2
+% image (coronall
+B1
+9
+and FA images of an axial slice of
+A1-A2) bu-image
+(Subplots A3-
+FIGURE 9. (Subplots
+of experimental results;
+an in vivo scan used for presentation
+region indicated by the yellow
+corresponding to the localized s/mu and b = 3000 s/mm,
+A4) ODFs
+Al-A2 for b = 1000
+of a coronal slice
+squares in Subplots B1-B2) hyimage and FA images
+B3-B4) ODFS corresponding. to the localized
+respectively: (Subplots
+from the same scan; (Subplots
+Subplots B1-B2 for b = 1000
+region indicated by the yellow squares in
+s/mm, respectively.
+s/mm? and b = 3000
+experimental study, real-life estimation has been performed using
+As the next step of our Section ). For the sake of the clarity of visalization, we restrict
+reconstructions to 2-D views (aka ""slices""), two examples
+in vivo diffusion data (see
+Subplots A1-A2 of the figure display an axial
+demonstration of the obtained
+fractional anisotropy (FA) image,
+of which are depicted in Fig 9. In particular,
+h-volume and its corresponiding slice from the same 3-D volume along
+slice of the acquired Subplots B1-B2 show a coronal
+Subplots A3-A4 of Fig. 9
+respectively, while
+in the same order. Additionally, indicated by the yellow squares in
+with its associated FA image, to the localized regious
+respectively. (To
+s/mmd and b = 3000 s/mm,
+show the ODFS corresponding
+FA
+over the background of their associated
+Subplots A1-A2 for the case of b = 1000
+facilitate the analysis, the ODFS are shown coronal view are shown in Subplots B3-B4 of
+ODFS have been computed by means
+values.) Analogous results pertaining to the
+the figure. It shoukd be noted that, in both cases, the
+balance between
+of the FRACT algorithm of [65), which seems to provide a reasonable","24 Q. ZHOU, O. MICHAILOVICH, AND Y. RATHI A1 -image (axial) A2 FA-image (axial) A3 ODFs: A4 ODFs: B1 -image (coronal) B2 FA-image (coronal) B3 ODFs: B4 ODFs: Figure 9. (Subplots A1-A2) b -image and FA images of an axial slice of 0 an in vivo scan used for presentation of experimental results; (Subplots A3- A4) ODFs corresponding to the localized region indicated by the yellow squares in Subplots A1-A2 for b = 1000 s/mm2 and b = 3000 s/mm2, respectively; (Subplots B1-B2) b -image and FA images of a coronal slice 0 from the same scan; (Subplots B3-B4) ODFs corresponding to the localized region indicated by the yellow squares in Subplots B1-B2 for b = 1000 s/mm2 and b = 3000 s/mm2, respectively. As the next step of our experimental study, real-life estimation has been performed using in vivo diﬀusion data (see Section ). For the sake of the clarity of visualization, we restrict demonstration of the obtained reconstructions to 2-D views (aka “slices”), two examples of which are depicted in Fig 9. In particular, Subplots A1-A2 of the ﬁgure display an axial slice of the acquired b -volume and its corresponding fractional anisotropy (FA) image, 0 respectively, while Subplots B1-B2 show a coronal slice from the same 3-D volume along with its associated FA image, in the same order. Additionally, Subplots A3-A4 of Fig. 9 show the ODFs corresponding to the localized regions indicated by the yellow squares in Subplots A1-A2 for the case of b = 1000 s/mm2 and b = 3000 s/mm2, respectively. (To facilitate the analysis, the ODFs are shown over the background of their associated FA values.) Analogous results pertaining to the coronal view are shown in Subplots B3-B4 of the ﬁgure. It should be noted that, in both cases, the ODFs have been computed by means of the FRACT algorithm of [65], which seems to provide a reasonable balance between ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",0.5574177999951644,0.5682451253481894,0.7058823529411765,0.8619631901840491,0.8264705882352941,0.8438438438438439,2154,340,1892,326,1224,240
+doctr,nontext,Black_Ink__1p0pct__10.tar_1401.6217.gz_ijnam_24_ori,Black_Ink,1p0pct,1.0,ok,"LARGE EDDY SIMULATIONS
+25
+APPROXIMATE DECONVOLUTION
+ONSO No 256
+ase
+OH0
+200
+(b) N 5
+()N=2
+FIGURE 17. Time series of total enstrophy for the hyper-
+differential filters (m = 4).
+e
+ONS(25)
+€
+NoADI (64) 0 06(54)
+DNS a256
+ADHDF-4 08154
+NOADIS)
+ADHDF-4
+AD-HDF4 06(84)
+10(64)
+ADHOF4 08 64)
+AD HDF
+AD HDF4 1.0(64)
+Scaling
+Scaling
+r/h
+r/h
+(b) N=5
+(W)N=2
+FIGURE 18. The third-order structure functions at t = 10 for the
+hyper-differential filters (m = 4).
+coefficients are averaged over the time interval 8 S t S 12. For N = 2,
+the best results. Comply
+yiekds the best results. For N = 5,1 E 1.0: yields again
+the N = 2 results with the N iE 5 results, the combination 7 = 1.0 and N = 2yickds
+the best results. As expected, the No-AD performs the worst for both N = 2 and
+decrease of the correlation
+N = 5. Increasing N results in a consistent significant
+coefficients for all values of the parameter T In general, the correlation coefficients
+of the velocity components are higher than those of the vorticity components.
+Based on the results in Figs. 15 and 16 and Tables 5 and 6, we conclude that
+the AD-DF with 7 = 1.0 and N = 2 yields the best overall results.","APPROXIMATE DECONVOLUTION LARGE EDDY SIMULATIONS 25 (a) N = 2 (b) N = 5 Figure 17. Time series of total enstrophy for the hyper- diﬀerential ﬁlters (m = 4). (a) N = 2 (b) N = 5 Figure 18. The third-order structure functions at t = 10 for the hyper-diﬀerential ﬁlters (m = 4). ≤ ≤ coeﬃcients are averaged over the time interval 8 t 12. For N = 2, γ = 1.0 yields the best results. For N = 5, γ = 1.0 yields again the best results. Comparing the N = 2 results with the N = 5 results, the combination γ = 1.0 and N = 2 yields the best results. As expected, the No-AD performs the worst for both N = 2 and N = 5. Increasing N results in a consistent signiﬁcant decrease of the correlation coeﬃcients for all values of the parameter γ. In general, the correlation coeﬃcients of the velocity components are higher than those of the vorticity components. Based on the results in Figs. 15 and 16 and Tables 5 and 6, we conclude that the AD-DF with γ = 1.0 and N = 2 yields the best overall results. ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",0.48045260000799317,0.39855072463768115,0.39805825242718446,0.7752293577981652,0.8203883495145631,0.7971698113207547,1104,206,1155,218,440,82
+doctr,nontext,Black_Ink__1p0pct__10.tar_1401.6440.gz_vFINAL-MBN-Schottky_6_ori,Black_Ink,1p0pct,1.0,ok,"10
+V
+Lom
+Pt Cu
+A=0
+Ag
+Wa Mom
+E conduction band
+Au
+dumld)
+$. E, E.
+4,1d)""
+E
+physisorption
+( 0: 0
+0.1
+2
+3 valence band
+Metal
+1BN
+0.01- 2.6 2.8 3 3.2 3.4 36 3.8
+Bom
+A
+4.2 4.4
+d(A)
+conductiont band
+W, Mum
+FIG. 5, (Color online) Potential
+0 5,
+BN interfaces as in Fig.
+steps Sunns(d) at metallhs-
+chemisorption
+4 plotted on a koparithmic
+E,
+the metals on which
+A-BN is physisorbed.
+scale for
+the fit function
+The solid line gives
+6
+of Eq. 5; the dashed
+0:
+4.(d) used for
+line gives the function
+graphene on these metals in Ref. 30.
+2
+3
+valence band
+FIG. 6. (Color online) Top: schematic
+A- 2
+illustration of the en-
+ergy levels at a metalla-IN
+This fit function is shown in Fig. 5 along
+interface for three layers of A-BN
+when the first layer is
+uum level and the Fermi plysisorbed. Ene and Er are the vac-
+points, which shows that the fit is
+with the data
+exception seems to be Al for d < remarkably 3.0 A, good. An
+level, respectively. Wi WSnxe and
+Aurax are the work
+oft the metalla-IN function of the clean metal surface, that
+be expected as there regime
+but this is to
+respectively. Eet structure, and the interface potential
+deviation of the fanction chemisorption sets in. The
+Eer and E4 are the top of the valence step,
+from a simple
+of A-BN, the
+most
+prominent for d > 4.0 A. The
+exponential is
+bottom of the conduction
+band
+the dipole resulting from exchange reason for this is that
+gap, respectively. t, and Pu are the
+band, and the band
+for holes and electrons. respectively. Schottky barrier heights
+rapidly to zero at large distances. repulsion
+decreases
+4; = IE, Erl R Ry Bottom: In the physisorbed
+small dipole that results
+What
+from van der Waals remains is a
+is chemisorhed on the metal
+if the first layer of A-BN case
+between the metal
+nentially to zero as a and A-BN56 that does not interactions go expo-
+(resulting in a distorted A-BN
+layer) a small additional
+develops between the first potential and step Aax of order 0.1 eV
+function of d, but rather as
+law d"". In the
+eral, * and dy can differ the second A-BN layer. In gen-
+present case, the numbers
+a power
+small to
+by much more, by electron volts
+pinpoint the exact value of a.
+(see Tables and II).
+become too
+A function of the form given in Eq.
+by Khomyakor et al. to describe
+(5) was used
+encountered in the
+the potential step step A(d) remainest a
+substrates7.32 The plasisorption of graphene on metal functional form as
+coukd be fitted
+ied in the present bonding of A-BN to the metals stud-
+with the same
+The function A,(d) extracted
+in Refs. 30 and 324
+of the equilibrium paper is very similar. A comparison
+shown in Fig, 5. For distances
+in the typical
+binding separations and
+ploxisorption regime 2.8
+Table I to those for
+finction
+energies
+the: same classification graphene on metals in Ref. 30 gives
+is
+<i d < 4.0 A, this
+very close to that obtained for
+in
+interfaces, Indicating that in their
+metall-BN
+into chemisorption and
+tion for both
+graphene and 4-BN. The 4-BN layer plosbsorpe
+surfaces, A-BN and graphene behave adsorption on metal
+a slightly
+does. In the stronger bond with the metals than
+forms
+very similarly.
+C. Energy
+level alignment
+graphene
+case of graphene the
+tial step is complicated
+analysis of the poten-
+the metal and graphene"".22.as. bwy the electron transfer between
+A schematic illastration of the
+Schottky barrier formed
+at a metalld-BN
+In the case of A-BN, this
+cannot (eaxily) happen
+interface is shown in Fig. 6 (top).
+define the
+because it is a large band gap in-
+p-type Schottky barrier height
+sulator. After
+We
+modeling the effect of electron transfer in
+the
+metallgraphene case, a contribution to the potential
+as
+,-E, - Wir + Asms(d). / ABN:
+(6)
+The 95% confidence intervals of the parameters
+Here Wit is the work function of the clean
+EmLSILm respectively The decay
+face, Auuxld)
+between 1.82 A-1 for
+90,1.2 are
+is the interface
+metal sur-
+parameter 7 varies
+A-1 gives a reasonable Ag and 1.92 A-1 for Pt. The
+potential step discussed
+in the
+previous section,
+fit for all metals.
+Aax is a small
+value 1.85 tween the first and
+second A-BN layer potential step be-
+and E, is the
+position of the top of the (discussed below)
+valence band of","7 10 E vac Δ Δ = 0 Al M|BN BN Cu E conduction band Pt Ag W W c Au M M|BN Φ E E d) (eV) 1 DD Mc(BdN) (*d) EF Φ*p Φnp v g physisorption (N 1 2 3 valence band B M 0.1 D Metal h-BN E Δ vac Δ BN M|BN conduction band 0.01 2.6 2.8 3 3.2 3.4 3.6 3.8 4 4.2 4.4 d (Å) WM WM|BN Φn Eg chemisorption | E FIG. 5. (Color online) Potential steps ∆M|BN(d) at metal h- F Φ* Φp BN interfaces as in Fig. 4 plotted on a logarithmic scale for p 2 3 valence band the metals on which h-BN is physisorbed. The solid line gives 1 the ﬁt function of Eq. 5; the dashed line gives the function ∆ (d) used for graphene on these metals in Ref. 30. c FIG. 6. (Color online) Top: schematic illustration of the en- | ergy levels at a metal h-BN interface for three layers of h-BN ˚A−1. 2 when the ﬁrst layer is physisorbed. Evac and EF are the vac- uum level and the Fermi level, respectively. W , W | , and This ﬁt function is shown in Fig. 5 along with the data M M BN ∆ | are the work function of the clean metal surface, that points, which shows that the ﬁt is remarkably good. An M BN | of the metal h-BN structure, and the interface potential step, exception seems to be Al for d < 3.0 ˚A, but this is to respectively. E , E , and E are the top of the valence band v c g be expected as there regime chemisorption sets in. The of h-BN, the bottom of the conduction band, and the band deviation of the function from a simple exponential is gap, respectively. Φ and Φ are the Schottky barrier heights p n most prominent for d > 4.0 ˚A. The reason for this is that for holes and electrons, respectively. In the physisorbed case ∗ | − | ≈ the dipole resulting from exchange repulsion decreases Φp = Ev EF Φp. Bottom: if the ﬁrst layer of h-BN rapidly to zero at large distances. What remains is a is chemisorbed on the metal (resulting in a distorted h-BN small dipole that results from van der Waals interactions layer) a small additional potential step ∆BN of order 0.1 eV between the metal and h-BN56 that does not go expo- develop∗s between the ﬁrst and the second h-BN layer. In gen- eral, Φ and Φ can diﬀer by much more, by electron volts nentially to zero as a function of d, but rather as a power p p (see Tables I and II). law dα. In the present case, the numbers become too small to pinpoint the exact value of α. A function of the form given in Eq. (5) was used step ∆ (d) remained that could be ﬁtted with the same by Khomyakov et al. to describe the potential step c functional form as Eq. (5). The function ∆ (d) extracted encountered in the physisorption of graphene on metal c in Refs. 30 and 32 is also shown in Fig. 5. For distances substrates30,32. The bonding of h-BN to the metals stud- in the typical physisorption regime 2.8 < d < 4.0 ˚A, this ied in the present paper is very similar. A comparison | function is very close to that obtained for metal h-BN of the equilibrium binding separations and energies in interfaces, indicating that in their adsorption on metal Table I to those for graphene on metals in Ref. 30 gives surfaces, h-BN and graphene behave very similarly. the same classiﬁcation into chemisorption and physisorp- C. Energy level alignment tion for both graphene and h-BN. The h-BN layer forms a slightly stronger bond with the metals than graphene A schematic illustration of the Schottky barrier formed does. In the case of graphene the analysis of the poten- | at a metal h-BN interface is shown in Fig. 6 (top). We tial step is complicated by the electron transfer between the metal and graphene30,32,58. In the case of h-BN, this deﬁne the p-type Schottky barrier height as cannot (easily) happen because it is a large band gap in- sulator. After modeling the eﬀect of electron transfer in − − | Φ = E W + ∆ | (d) ∆ . (6) the metal graphene case, a contribution to the potential p v M M BN BN Here W is the work function of the clean metal sur- M face, ∆ | (d) is the interface potential step discussed 2 T±he 9±5% co±nﬁdence intervals of the parameters a0,1,2 are M BN 291, 184, 29−, respectively. The −decay parameter γ varies in the previous section, ∆BN is a small potential step be- between 1.82 ˚A 1 for Ag and 1.92 ˚A 1 for Pt. The value 1.85 tween the ﬁrst and second h-BN layer (discussed below) − ˚A 1 gives a reasonable ﬁt for all metals. and E is the position of the top of the valence band of v ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.8194565999874612,0.6707478491065519,0.7886904761904762,0.8463576158940397,0.6339285714285714,0.7249007373794667,6044,1008,4152,755,4054,795
+doctr,nontext,Black_Ink__1p0pct__10.tar_1401.6465.gz_Dpt_Extended_Robb_Ostrander_Revised_Preprint.v4_3_ori,Black_Ink,1p0pct,1.0,ok,"mo
+0.5
+Imal
+Im,l
+0
+Imul
+- Iml
+Critic
+od
+0.5
+mo
+-
+4.5
+5.5
+5
+P
+FIG. 1. (Color online) Dynamic phase diagram illustrating the bifurcation of Fourier coefficients
+mo, m2 and m4 below Po. Here a = My3 L ,b = 3y3 and Hi = 1.5, for which it is found that
+Pc = 5.319357661995. Note that the values +mzjl and -Imajl are displayed below Pe in Fig. 1
+for simplicity; the two stable asymmetric loops actually have opposite complex Fourier components
+maj and -m2j:
+behavior of mo in the GL model defined by Eq. (1) can be observed in Fig. 1. In addition,
+the Fourier components m2 * - W undergo a similar bifurcation at Pu. That is, above Ps
+there is a stable symmetric Ayareresis loop with 1112 = m4 = 0. Below Pz there are two
+stable asymmetric loops with opposite values 12 = tma,2 and I4 = tma4, as well as one
+unstable symmetric loop with mo = 0. It was shown in Ref. [4] that m2j = 0 (for j integer)
+above Pa but the bifurcation of m2 and m4 below Pc has not been reported before to our
+knowledge. A similar bifurcation occurs for all even Fourier components TRzj- It is interesting
+to note, however, that whereas the constant component mo increases monotonically below
+Pa the amplitudes Imal and Imal increase over a limited range below Pa and then decrease,
+eventually approaching 0 as the period P decreases to 0.
+To within the numerical accuracy of our simulations, the bifurcation in all three com-
+ponents mo, m2 and T4 occurred at the same critical value Po The critical period can be
+located numerically by applying the stability criterion
+Elmf-
+a
+(3)
+6b
+4","FIG. 1. (Color online) Dynamic phase diagram illustrating the bifurcation of Fourier coeﬃcients √ √ − m , m and m below P . Here a = 3 3, b = 3 3, and H = 1.5, for which it is found that 0 2 4 C 4 8 1 | | −| | P = 5.319357661995. Note that the values + m and m are displayed below P in Fig. 1 C 2j 2j c for simplicity; the two stable asymmetric loops actually have opposite complex Fourier components − m and m . 2j 2j behavior of m in the GL model deﬁned by Eq. (1) can be observed in Fig. 1. In addition, 0 the Fourier components m and m undergo a similar bifurcation at P . That is, above P 2 4 c c there is a stable symmetric hysteresis loop with m = m = 0. Below P there are two 2 4 c ± ± stable asymmetric loops with opposite values m = m and m = m , as well as one 2 s,2 4 s,4 unstable symmetric loop with m = 0. It was shown in Ref. [4] that m = 0 (for j integer) 0 2j above P , but the bifurcation of m and m below P has not been reported before to our c 2 4 c knowledge. A similar bifurcation occurs for all even Fourier components m . It is interesting 2j to note, however, that whereas the constant component m increases monotonically below 0 | | | | P , the amplitudes m and m increase over a limited range below P , and then decrease, c 2 4 c eventually approaching 0 as the period P decreases to 0. To within the numerical accuracy of our simulations, the bifurcation in all three com- ponents m , m and m occurred at the same critical value P . The critical period can be 0 2 4 c located numerically by applying the stability criterion (cid:88) | | − a m 2 = (3) k,c 6b k 4 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.6471670999890193,0.21506024096385543,0.4112676056338028,0.7869415807560137,0.6450704225352113,0.7089783281733747,1660,355,1557,291,357,146
+doctr,nontext,Black_Ink__1p0pct__10.tar_1401.6465.gz_Dpt_Extended_Robb_Ostrander_Revised_Preprint.v4_5_ori,Black_Ink,1p0pct,1.0,ok,"102
+103
+10
+105
+10°
+107L
+105
+10*
+10*
+10:18
+107
+10°
+109
+€
+FIG. 2. (Color online) Critical scaling of order parameter scaling variables 2k with respect to
+the scaled period 6. The plots for 2k1 k = 0,.. ...7 are shown individually in the figure, along with a
+reference line representing scaling with exponent 1/2.
+below the critical period Pc. Because we investigate deviations in various quantities at
+and nearby a numerically determined critical period, this requires very accurate simulation,
+achieved using Cash-Karp Runge-Kutta integration in long double precision variables (ac-
+curate to twenty decimal places on the computer system used). The steady-state loops for a
+given field period P above P were determined using a shooting method, which located the
+initial magnetization values m(0) resulting in the same subsequent value m(t = P) = m(0)
+at the end of the field cycle. The use of the shooting method circumvents the issue of critical
+slowing down occurring near the critical period, in which the convergence time to the steady-
+state becomes inconveniently large during normal time evolution. For the scaling variables,
+we use the scaled period € = P-P and
+Pe
+(5)
+Zk = AAP - Imeel?
+Note the scaling variable Zk reduces to my or even k, since mke = 0 in this case.
+As shown in Fig. 2, the quantities 2k scale with respect to the scaled period € with critical","-2 10 -3 10 -4 10 k z -5 10 Cε1/2 10-6 zzzzzzzz01234567 -7 10 -10 -9 -8 -7 -6 -5 -4 10 10 10 10ε 10 10 10 FIG. 2. (Color online) Critical scaling of order parameter scaling variables z with respect to k the scaled period (cid:15). The plots for z , k = 0, ...7 are shown individually in the ﬁgure, along with a k reference line representing scaling with exponent 1/2. below the critical period P . Because we investigate deviations in various quantities at c and nearby a numerically determined critical period, this requires very accurate simulation, achieved using Cash-Karp Runge-Kutta integration in long double precision variables (ac- curate to twenty decimal places on the computer system used). The steady-state loops for a given ﬁeld period P above P were determined using a shooting method, which located the c initial magnetization values m(0) resulting in the same subsequent value m(t = P ) = m(0) at the end of the ﬁeld cycle. The use of the shooting method circumvents the issue of critical slowing down occurring near the critical period, in which the convergence time to the steady- state becomes inconveniently large during normal time evolution. For the scaling variables, − we use the scaled period (cid:15) = Pc P and Pc (cid:113) | | − | | z = m 2 m 2 (5) k k k,c | | Note the scaling variable z reduces to m for even k, since m = 0 in this case. k k k,c As shown in Fig. 2, the quantities z scale with respect to the scaled period (cid:15) with critical k 6 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",0.29794079999555834,0.6640204865556978,0.592741935483871,0.8638297872340426,0.4092741935483871,0.5554035567715457,3905,496,1369,235,2593,294

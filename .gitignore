@@ -1,0 +1,22 @@
+# Dataset (downloaded separately; ~1.9 GB)
+data/oprb/
+.hf_cache/
+.torch_cache/
+
+# Runtime artefacts
+logs/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Generated report previews (keep report.html / PDF only when final)
+report/preview_p*.png
+report/_extract.txt
+report/report.html
+report/Lab02_OPRB_Report.pdf
+report/figures/
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "model": "doctr",
+  "display_name": "docTR (DBNet + CRNN)",
+  "family": "OCR",
+  "device": "cuda",
+  "load_sec": 13.686220500007039,
+  "samples": 20,
+  "completed": 20,
+  "failures": 0,
+  "python": "3.11.9",
+  "torch": "2.5.1+cu118",
+  "cuda": "NVIDIA GeForce GTX 1650",
+  "timestamp": "2026-12-06 19:51:59"
+}

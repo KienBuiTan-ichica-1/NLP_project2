@@ -1,0 +1,50 @@
+{
+  "full_test": {
+    "pages": 9000,
+    "by_category": {
+      "text": 6000,
+      "nontext": 3000
+    },
+    "by_occlusion_type": {
+      "Black_Ink": 1537,
+      "Through_Dust": 1537,
+      "White_Burnt": 1537,
+      "White_Whitener": 1537,
+      "Through_Stamp": 1429,
+      "Sim": 1423
+    },
+    "by_density": {
+      "n/a": 2852,
+      "1p0pct": 2117,
+      "2p0pct": 2070,
+      "0p5pct": 1961
+    }
+  },
+  "sample": {
+    "pages": 1000,
+    "by_category": {
+      "text": 675,
+      "nontext": 325
+    },
+    "by_occlusion_type": {
+      "White_Burnt": 185,
+      "Sim": 172,
+      "Through_Stamp": 168,
+      "Through_Dust": 166,
+      "White_Whitener": 160,
+      "Black_Ink": 149
+    },
+    "by_density": {
+      "1p0pct": 251,
+      "2p0pct": 208,
+      "0p5pct": 201
+    }
+  },
+  "gt_sample": {
+    "mean_tokens": 632.859,
+    "median_tokens": 528.5,
+    "mean_chars": 4068.919,
+    "total_chars": 4068919,
+    "total_words": 634922
+  }
+}
