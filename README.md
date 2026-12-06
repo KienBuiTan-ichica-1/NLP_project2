@@ -83,10 +83,15 @@ run can simply be restarted.
 ## Google Colab
 
 `notebooks/OPRB_Colab.ipynb` runs the same pipeline on Colab: clone → mount Drive →
-install → download OPRB → run the five models with a live progress table → aggregate →
-export PDF. `data/`, `results/` and `report/` are symlinked into
-`MyDrive/OPRB_Lab02`, and `src/colab_bootstrap.py` keeps whichever checkpoint CSV has
-more completed rows, so local and Colab runs can be merged safely.
+install → download OPRB → run the models with a live progress table → aggregate →
+export PDF.
+
+Drive is **optional but recommended**: only `results/` and `report/` are symlinked into
+`MyDrive/OPRB_Lab02`, so checkpoints survive a dead session. `data/oprb` stays on the
+local Colab disk because reading 9,000 JPEGs through the Drive FUSE mount would inflate
+the measured latency. `src/colab_bootstrap.py` keeps whichever checkpoint CSV has more
+completed rows, so local and Colab runs merge safely. Without mounting Drive, skip
+cell 4 and the notebook keeps everything in `/content` (lost when the runtime dies).
 
 Progress at any time:
 

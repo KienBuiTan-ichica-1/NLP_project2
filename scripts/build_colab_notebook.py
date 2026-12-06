@@ -26,11 +26,14 @@ Notebook này chạy đánh giá 5 mô hình nhẹ trên mẫu 3.000 ảnh (có 
 
 ```
 MyDrive/OPRB_Lab02/
-  data/samples.csv      danh sách ảnh + data/oprb (1.9 GB)
+  data/samples.csv      danh sách ảnh (bản sao để resume)
   results/per_image/    checkpoint từng mô hình
   report/               PDF cuối
 ```
 
+> `data/oprb` (1.9 GB ảnh) được tải vào **đĩa local của Colab**, không nằm trên Drive:
+> đọc ảnh qua Drive sẽ làm sai lệch thời gian suy luận. Chỉ `results/` và `report/`
+> cần sống sót qua phiên Colab.
 > Lần đầu chạy: Drive trống → notebook tự copy snapshot kết quả từ git sang Drive.
 > Các lần sau: file nào có nhiều dòng hơn sẽ được giữ lại.
 """),
@@ -58,7 +61,7 @@ if not os.path.isdir(REPO_DIR):
 os.chdir(REPO_DIR)
 print("repo:", os.getcwd())
 """),
-    md("## 4. Nối data/results/report vào Drive"),
+    md("## 4. Nối `results/` + `report/` vào Drive (data giữ local)"),
     code("""import subprocess, sys
 
 subprocess.run([sys.executable, "src/colab_bootstrap.py",
